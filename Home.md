@@ -28,13 +28,26 @@ Der Neuste Release kann unter <https://github.com/bfs-preis/impi/releases> runte
 ## Installation Windows
 
 ### Setup
+Die Datei `ImPI.Setup.{version}.exe` runterladen.(Eventuel muss die Datei noch Unblocked werden -->Properties-->Unblock)
+
+Danach das Setup starten. (Wird unter `{SystemDrive}:\Users\{Benutzer}\AppData\Local\Programs\impi` installiert)
+
+Danach kann das Prgramm via StartMenu gestartet werden.
+
 
 ### Manual
+Die Datei `impi-win-build.zip` runterladen und entpacken.
+
+Danach die Datei `ImPi.exe` starten. (Eventuel muss die Datei noch Unblocked werden -->Properties-->Unblock)
 
 ## Installation Linux
 
 ### AppImage
+Die Datei `impi-{version}-x86_64.AppImage` runterladen.
 
+Das Datei muss ausführbar gemacht werden. (`chmod a+x impi-{version}-x86_64.AppImage`)
+
+Danach kann die Datei ausgeführt werden.
 # Input Datei
 [Spezifikation](InputFile)
 # GWR Daten

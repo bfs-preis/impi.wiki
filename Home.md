@@ -92,6 +92,8 @@ Options:
 
 Zeigt die Graphische Resultat Übersicht einer Output Datei an.
 
+Wenn keine Output Datei angeben wird, muss zuerst eine ausgewählt werden (FileOpenDialo).
+
 ```
 ImPI.exe result {File} {Options} 
 

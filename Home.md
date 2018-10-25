@@ -10,7 +10,7 @@ Inhalt
     - [Installation Linux](#installation-linux)
         - [AppImage](#appimage)
 - [Input Datei](#input-datei)
-- [GWR Daten](#gwr-daten)
+- [Geo Datenbank](#geo-datenbank)
 - [Kommandozeile](#kommandozeile)
     - [help](#help)
     - [cli](#cli)
@@ -53,7 +53,7 @@ Das Datei muss ausführbar gemacht werden. (`chmod a+x impi-{version}-x86_64.App
 Danach kann die Datei ausgeführt werden.
 # Input Datei
 [Spezifikation](InputFile)
-# GWR Daten
+# Geo Datenbank
 
 # Kommandozeile
 

@@ -6,7 +6,7 @@ Inhalt
     - [Download](#download)
     - [Installation Windows](#installation-windows)
         - [Setup](#setup)
-        - [Manual](#manual)
+        - [Manuell](#manuell)
     - [Installation Linux](#installation-linux)
         - [AppImage](#appimage)
 - [Input Datei](#input-datei)
@@ -38,7 +38,7 @@ Danach das Setup starten. (Wird unter `{SystemDrive}:\Users\{Benutzer}\AppData\L
 Danach kann das Programm via StartMenu gestartet werden.
 
 
-### Manual
+### Manuell
 Die Datei `impi-win-build.zip` runterladen und entpacken.
 
 Danach die Datei `ImPi.exe` starten. (Eventuel muss die Datei noch Unblocked werden -->Properties-->Unblock)

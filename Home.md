@@ -4,6 +4,14 @@ Inhalt
 
 - [Installation](#installation)
     - [Download](#download)
+    - [Installation Windows](#installation-windows)
+        - [Setup](#setup)
+        - [Manual](#manual)
+    - [Installation Linux](#installation-linux)
+        - [AppImage](#appimage)
+- [Input Datei](#input-datei)
+- [GWR Daten](#gwr-daten)
+- [Kommandozeile](#kommandozeile)
 
 # Installation 
 

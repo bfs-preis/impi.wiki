@@ -8,7 +8,7 @@ Die Definition der Felder:
 			
 		
 | Feld                   | Type        | Beschreibung                              | Nomenklatur                                                                                                  |
-| ---------------------- | ----------- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| :--- | :--- | :--- | :--- |
 | TransactionDate        | String (DD.MM.YYYY)        | Transaktionsdatum                         |
 | Price                  | Number(,2)  | Finaler Kaufpreis                         |
 | Street                 | String(200) | Objekt-Identifikator (Strasse)            |

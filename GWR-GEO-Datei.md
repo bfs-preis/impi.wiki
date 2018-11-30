@@ -19,6 +19,10 @@ Die Definition der Felder:
 | TaxBurden              | Nomenklatur | Steuerbelastung pro Gemeinde in % | 1= 0 bis und mit 45 db<br/>  2= über 45 bis und mit 52 db<br/> 3=über 52 db |
 | TravelTimeToCenters    | Nomenklatur | Reisezeit zu Zentren in Minuten | 1= 0 bis und mit 11<br/> 2= über 11 bis und mit 18<br/> 3= über 18 |
 | PublicTransportQuality | Nomenklatur | ÖV-Güteklasse | 1=Klasse A<br/> 2=Klasse B<br/> 3=Klasse C<br/> 4=Klasse D<br/> 5=Klasse E |
+| NoiseExposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1= 0 bis und mit 45 db<br/>  2= über 45 bis und mit 52 db<br/> 3=über 52 db |
+
+ 
+
 
 
 

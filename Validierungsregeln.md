@@ -28,20 +28,21 @@
 28. ObjectType = Eigentumswohnung and CondominiumType is missing, RedFlag: false
 29. ObjectType = Eigentumswohnung and CondominiumType ≠ Geschosswohnung, Attikawohnung, Gartenwohnung, Loft or Andere, RedFlag: false
 30. YearOfConstruction is missing, RedFlag: true
-31. NumberOfRooms is missing, RedFlag: false
-32. NumberOfRooms ≤ zero, RedFlag: false
-33. NumberOfRooms Format ≠ Number(2,1), RedFlag: false
-34. NumberOfBathrooms is missing, RedFlag: false
-35. NumberOfBathrooms < zero, RedFlag: false
-36. NumberOfBathrooms Format ≠ Number(2), RedFlag: false
-37. NumberOfParkings is missing, RedFlag: false
-38. NumberOfParkings < zero, RedFlag: false
-39. NumberOfParkings Format ≠ Number(2), RedFlag: false
-40. ConstructionQuality is missing, RedFlag: false
-41. ConstructionQuality ≠ schlecht, durchschnittlich, gut or sehr gut, RedFlag: false
-42. PropertyCondition is missing, RedFlag: false
-43. PropertyCondition ≠ schlecht, intakt, saniert or neuwertig, RedFlag: false
-44. PrimaryOrSecondaryHome is missing, RedFlag: false
-45. PrimaryOrSecondaryHome ≠ Erstwohnung or Zweitwohnung, RedFlag: false
-46. OwnerOccupiedOrRented is missing, RedFlag: false
-47. OwnerOccupiedOrRented ≠ sebstgenutzt or vermietet, RedFlag: false
+31. YearOfConstruction != 1,2,3,4,5,6,7, RedFlag: true
+32. NumberOfRooms is missing, RedFlag: false
+33. NumberOfRooms ≤ zero, RedFlag: false
+34. NumberOfRooms Format ≠ Number(2,1), RedFlag: false
+35. NumberOfBathrooms is missing, RedFlag: false
+36. NumberOfBathrooms < zero, RedFlag: false
+37. NumberOfBathrooms Format ≠ Number(2), RedFlag: false
+38. NumberOfParkings is missing, RedFlag: false
+39. NumberOfParkings < zero, RedFlag: false
+40. NumberOfParkings Format ≠ Number(2), RedFlag: false
+41. ConstructionQuality is missing, RedFlag: false
+42. ConstructionQuality ≠ schlecht, durchschnittlich, gut or sehr gut, RedFlag: false
+43. PropertyCondition is missing, RedFlag: false
+44. PropertyCondition ≠ schlecht, intakt, saniert or neuwertig, RedFlag: false
+45. PrimaryOrSecondaryHome is missing, RedFlag: false
+46. PrimaryOrSecondaryHome ≠ Erstwohnung or Zweitwohnung, RedFlag: false
+47. OwnerOccupiedOrRented is missing, RedFlag: false
+48. OwnerOccupiedOrRented ≠ sebstgenutzt or vermietet, RedFlag: false

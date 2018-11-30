@@ -23,12 +23,12 @@
 23. ObjectType = Einfamilienhaus and SingleFamilyHouseType is missing, RedFlag: false
 24. ObjectType = Einfamilienhaus and SingleFamilyHouseType ≠ Freistehend, Doppelhaushälfte, Reiheneckhaus, Reihenmittelhaus, Terrassenhaus, Andere, RedFlag: false
 25. ObjectType = Eigentumswohnung and NetLivingArea is missing, RedFlag: true
-26- ObjectType = Eigentumswohnung and NetLivingArea ≤ zero, RedFlag: true
+26. ObjectType = Eigentumswohnung and NetLivingArea ≤ zero, RedFlag: true
 27. ObjectType = Eigentumswohnung and Format of NetLivingArea ≠ Number(4), RedFlag: true
 28. ObjectType = Eigentumswohnung and CondominiumType is missing, RedFlag: false
 29. ObjectType = Eigentumswohnung and CondominiumType ≠ Geschosswohnung, Attikawohnung, Gartenwohnung, Loft or Andere, RedFlag: false
 30. YearOfConstruction is missing, RedFlag: true
-31. YearOfConstruction != 1,2,3,4,5,6,7, RedFlag: true
+31. YearOfConstruction Format ≠ Number(4), RedFlag: true
 32. NumberOfRooms is missing, RedFlag: false
 33. NumberOfRooms ≤ zero, RedFlag: false
 34. NumberOfRooms Format ≠ Number(2,1), RedFlag: false

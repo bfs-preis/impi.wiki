@@ -20,6 +20,10 @@ Die Definition der Felder:
 | Travel Time To Centers    | Nomenklatur | Reisezeit zu Zentren in Minuten | 1=0 bis 11min<br/> 2=über 11 bis 18min<br/> 3=über 18min |
 | Public Transport Quality | Nomenklatur | ÖV-Güteklasse | 1=Klasse A<br/> 2=Klasse B<br/> 3=Klasse C<br/> 4=Klasse D<br/> 5=Klasse E |
 | Noise Exposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
+| Slope          | Nomenklatur | Hangneigung | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3= über 9 Grad|
+
+
+
 
  
 

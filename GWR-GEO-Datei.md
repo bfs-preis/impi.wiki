@@ -22,7 +22,7 @@ Die Definition der Felder:
 | Noise Exposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
 | Slope          | Nomenklatur | Hangneigung | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3über 9 Grad|
 | Exposure       | Nomenklatur | Exposition (Himmelsrichtungen) | 1=Nord, Nordwest, Ost, Nordost<br/> 2=West, Südwest, Süd, Südost |
-| LakeView       | Nomenklatur | Sichtbare Seefläche (in ha) | 1= 0 bis 100ha<br/> 2= 100 bis 600ha<br/> 3= über 600ha
+| LakeView       | Nomenklatur | Sichtbare Seefläche (in ha) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha
 
 
 

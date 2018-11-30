@@ -16,10 +16,10 @@ Die Definition der Felder:
 | Major Statistical Region | Nomenklatur | Grossregionen               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Nordwestschweiz<br/> 4=Zürich<br/> 5=Ostschweiz<br/> 6=Zentralschweiz<br/> 7=Ticino |
 | CommunityType          | Nomenklatur | Gemeindetyp    | 1=Städtische Gemeinde einer grossen Agglomeration<br/> 2=Städtische Gemeinde einer mittelgrossen Agglomeration<br/> 3=Städtische Gemeinde einer kleinen oder ausserhalb einer Agglomeration<br/> 4=Periurbane Gemeinde hoher Dichte<br/> 5=Periurbane Gemeinde mittlerer Dichte<br/> 6=Periurbane Gemeinde geringer Dichte<br/> 7=Ländliche Zentrumsgemeinde<br/> 8=Ländliche Gemeinde nahe grosser Agglomerationen<br/> 9=Ländliche periphere Gemeinde |
 | Second Appartement Quota | Boolean     | Zweitwohnungsquote der Gemeinde (über 20%) |  |
-| TaxBurden              | Nomenklatur | Steuerbelastung pro Gemeinde in % | 1= 0 bis 45 db<br/>  2= über 45 bis 52 db<br/> 3=über 52 db |
+| TaxBurden              | Nomenklatur | Steuerbelastung pro Gemeinde in % | 1= 0 bis 5.4<br/>  2= über 5.4 bis 6.8 db<br/> 3=über 6.8 |
 | Travel Time To Centers    | Nomenklatur | Reisezeit zu Zentren in Minuten | 1= 0 bis und mit 11<br/> 2= über 11 bis und mit 18<br/> 3= über 18 |
 | Public Transport Quality | Nomenklatur | ÖV-Güteklasse | 1=Klasse A<br/> 2=Klasse B<br/> 3=Klasse C<br/> 4=Klasse D<br/> 5=Klasse E |
-| Noise Exposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1= 0 bis und mit 45 db<br/>  2= über 45 bis und mit 52 db<br/> 3=über 52 db |
+| Noise Exposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1= 0 bis 45 db<br/>  2= über 45 bis 52 db<br/> 3=über 52 db |
 
  
 

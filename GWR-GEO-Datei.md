@@ -9,8 +9,8 @@ Die Definition der Felder:
 | :---- | :---- | :---- | :---- |
 | EGID			 | Number(,0)  | Transaktionsdatum              |
 | Street                 | String(200) | Objekt-Identifikator (Strasse) |
-| StreetNumber           | String(10)  | Objekt-Identifikator<br/> (Strassennummer)|
-| ZipCode                | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |
+| Street Number           | String(10)  | Objekt-Identifikator<br/> (Strassennummer)|
+| Zip Code                | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |
 | Community              | String(200) | Objekt-Identifikator<br/> (Ort)           |
 | Canton             	 | Nomenklatur | Kanton                         | 1=Zürich<br/> 2=Bern<br/> 3=Luzern<br/> 4=Uri<br/> 5=Schwyz<br/> 6=Obwalden<br/> 7=Nidwalden<br/> 8=Glarus<br/> 9=Zug<br/> 10=Fribourg<br/> 11=Solothurn<br/> 12=Basel-Stadt<br/> 13=Basel-Landschaft<br/> 14=Schaffhausen<br/> 15=Appenzell Ausserrhoden<br/> 16=Appenzell Innerrhoden<br/> 17=St. Gallen<br/> 18=Graubünden<br/> 19=Aargau<br/> 20=Thurgau<br/> 21=Ticino<br/> 22=Vaud<br/> 23=Valais<br/> 24=Neuchâtel<br/> 25=Genève<br/> 26=Jura |
 | Major Statistical Region | Nomenklatur | Grossregionen               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Nordwestschweiz<br/> 4=Zürich<br/> 5=Ostschweiz<br/> 6=Zentralschweiz<br/> 7=Ticino |
@@ -22,8 +22,8 @@ Die Definition der Felder:
 | Noise Exposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
 | Slope          | Nomenklatur | Hangneigung | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3über 9 Grad|
 | Exposure       | Nomenklatur | Exposition (Himmelsrichtungen) | 1=Nord, Nordwest, Ost, Nordost<br/> 2=West, Südwest, Süd, Südost |
-| LakeView       | Nomenklatur | Sichtbare Seefläche (in ha) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha |
-| MountainView   | Nomenklatur | Anzahl sichtbare Berggipfel | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
+| Lake View       | Nomenklatur | Sichtbare Seefläche (in ha) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha |
+| Mountain View   | Nomenklatur | Anzahl sichtbare Berggipfel | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
 | Distance To Lakes| Nomenklatur | Distanz zum nächsten See in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | Distance To Rivers| Nomenklatur | Distanz zum nächsten Fluss in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | Distance To High Voltage Power Lines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |

@@ -61,6 +61,8 @@ Danach kann die Datei ausgeführt werden.
 [Spezifikation](GWR-GEO-Datei)
 # Verarbeitung
 [Validierungsregeln](Validierungsregeln)
+# Outputdatei
+[Spezifikation](Outputdatei)
 
 # Kommandozeile
 

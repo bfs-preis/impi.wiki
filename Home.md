@@ -57,7 +57,7 @@ Danach kann die Datei ausgeführt werden.
 # Input Datei
 [Spezifikation](InputFile)
 # Geo Datenbank
-[xxx](GWR-GEO-Datei)
+[Spezifikation](GWR-GEO-Datei)
 # Verarbeitung
 [Validierungsregeln](Validierungsregeln)
 

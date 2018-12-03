@@ -39,4 +39,8 @@ Die Definition der Felder:
 | Distance To Rivers| Nomenklatur | Distanz zum nächsten Fluss in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | Distance To High Voltage Power Lines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |
 |Fehlertyp Validierung| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
+| Matching Type | Nomenklatur |   | 1=objektgenaues Matching<br/> 2=Matching Strassenmitte<br/> 3=Matching PLZ<br/> 4=kein Matching möglich|
+
+
+ 
 

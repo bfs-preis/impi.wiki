@@ -20,6 +20,14 @@ Inhalt
     - [cli](#cli)
     - [result](#result)
 
+
+# IMPI-Tool
+Das IMPI-Tool wurde vom Bundesamt für Statistik (BFS) in Zusammenarbeit mit der Schweizerischen Bankiervereinigung (SBVg) entwickelt und wird im Rahmen der Erhebung zum Schweizerischen Immobilienpreisindex (IMPI) verwendet. Es ermöglicht den berichterstattenden Hypothekarinstituten eine Datenlieferung ohne Adresse der gehandelten Immobilien. 
+
+Beim IMPI-Tool handelt es sich um eine «Stand alone»-Software. Sein Betrieb erfordert keine Integration in das IT-System der Bank. Das Modul gibt es in der Version für das Betriebssystem Windows und in der Version für Linux. Das Tool ist «open source» und der Source Code ist einsehbar. Das BFS-IT-Modul kann vom Hypothekarinstitut selber oder von einer externen Stelle (bspw. mandatierte Drittstelle) betrieben werden. Das Tool kann entweder manuell verwendet oder via Commandline angesteuert werden.
+
+Die Berichterstatter bereiten quartalsweise die Informationen zu den Immobilientransaktionen des vergangenen Quartals in Form einer csv-Datei vor (Link Inputdatei). Diese wird anschliessend zusammen mit der GWR/GEO-Datei (Link GWR/GEO-Datei), welche das BFS jeweils im Vorfeld den Banken zukommen lässt, in das IMPI-Tool eingelesen. Das Tool validiert die Eingansdaten (Link Validierung) und reichert sie mit Informationen aus der GWR/GEO-Datei an. Die resultierende Outputdatei (Link Outputdatei) enthält keine Objektadressen mehr und ist anschliessend bereit für den Versand an das BFS.
+
 # Installation 
 
 ## Download

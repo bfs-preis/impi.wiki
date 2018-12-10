@@ -7,7 +7,7 @@ Die Definition der Felder:
 		
 | Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
 | :---- | :---- | :---- | :---- |
-| EGID			 | Number(,0)  | Transaktionsdatum              |
+| EGID			 | Number(,0)  |               |
 | Street                 | String(200) | Objekt-Identifikator (Strasse) |
 | Street Number           | String(10)  | Objekt-Identifikator<br/> (Strassennummer)|
 | Zip Code                | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |

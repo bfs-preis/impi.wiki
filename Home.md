@@ -10,10 +10,6 @@ Inhalt
         - [Manuell](#manuell)
     - [Version Linux](#installation-linux)
         - [AppImage](#appimage)
-- [Input Datei](#input-datei)
-- [Geo Datenbank](#geo-datenbank)
-- [Verarbeitung](#Verarbeitung)
-- [Outputdatei](#Outputdatei)
 - [Kommandozeile](#kommandozeile)
     - [help](#help)
     - [cli](#cli)
@@ -60,14 +56,6 @@ Die Datei `impi-{version}-x86_64.AppImage` runterladen.
 Das Datei muss ausführbar gemacht werden. (`chmod a+x impi-{version}-x86_64.AppImage`)
 
 Danach kann die Datei ausgeführt werden.
-# Input Datei
-[Spezifikation](InputFile)
-# Geo Datenbank
-[Spezifikation](GWR-GEO-Datei)
-# Verarbeitung
-[Validierungsregeln](Validierungsregeln)
-# Outputdatei
-[Spezifikation](Outputdatei)
 
 # Kommandozeile
 

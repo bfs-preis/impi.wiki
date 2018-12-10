@@ -4,8 +4,7 @@ Welcome to the impi wiki!
 
 Inhalt
 - [IMPI-Tool](#impi-tool)
-- [Installation](#installation)
-    - [Download](#download)
+- [Download](#download)
     - [Installation Windows](#installation-windows)
         - [Setup](#setup)
         - [Manuell](#manuell)
@@ -53,7 +52,7 @@ Die Datei `impi-win-build.zip` runterladen und entpacken.
 
 Danach die Datei `ImPi.exe` starten. (Eventuel muss die Datei noch Unblocked werden -->Properties-->Unblock)
 
-# Version Linux
+## Version Linux
 
 ### AppImage
 Die Datei `impi-{version}-x86_64.AppImage` runterladen.

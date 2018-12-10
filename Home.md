@@ -5,10 +5,10 @@ Welcome to the impi wiki!
 Inhalt
 - [IMPI-Tool](#impi-tool)
 - [Download](#download)
-    - [Installation Windows](#installation-windows)
+    - [Version Windows](#installation-windows)
         - [Setup](#setup)
         - [Manuell](#manuell)
-    - [Installation Linux](#installation-linux)
+    - [Version Linux](#installation-linux)
         - [AppImage](#appimage)
 - [Input Datei](#input-datei)
 - [Geo Datenbank](#geo-datenbank)

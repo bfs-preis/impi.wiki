@@ -3,7 +3,7 @@
 Welcome to the impi wiki!
 
 Inhalt
-
+- [IMPI-Tool](#impi-tool)
 - [Installation](#installation)
     - [Download](#download)
     - [Installation Windows](#installation-windows)

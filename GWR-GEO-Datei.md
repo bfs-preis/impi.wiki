@@ -1,6 +1,4 @@
-# Spezifikation GWR/GEO Datei
-
-xxxxxxxxxxxxxxxxxxxx
+Die GWR/GEO-Datei ist ein Datenbankfile, welches die Adressen sämtlicher relevanter Immobilien in der Schweiz samt der dazugehörigen Lagevariablen enthält. Die Adressen kommen aus dem Eidgenössischen Gebäude- und Wohnungsregister (GWR). Die Lagevariablen stammen aus öffentlich zugänglichen Geodatensätzen.
 
 Die Definition der Felder:
 			

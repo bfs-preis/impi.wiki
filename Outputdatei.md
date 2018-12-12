@@ -16,7 +16,7 @@ Die Definition der Felder:
 | LandArea               | Number(6)   | Grundstückfläche (bei Einfamilienhäusern) |
 | VolumeOfBuilding       | Number(6)   | Kubatur (bei Einfamilienhäusern)          |
 | NetLivingArea          | Number(6)   | Nettowohnfläche                           |
-| NumberOfRooms          | Number(2)   | Anzahl Zimmer                             |
+| NumberOfRooms          | Number(2,1)   | Anzahl Zimmer                             |
 | NumberOfBathrooms      | Number(2)   | Anzahl Nasszellen                         |
 | NumberOfParkings       | Number(2)   | Anzahl Parkplätze                         |
 | ConstructionQuality    | Nomenklatur | Ausbaustandard                            | 1=schlecht<br/> 2=durchschnittlich<br/> 3=gut<br/> 4=sehr gut                                                            |

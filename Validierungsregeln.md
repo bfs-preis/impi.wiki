@@ -1,3 +1,5 @@
+Im IMPI-Tool werden die Eingangsdaten der Berichterstatter validert. Nach dem Anreicherungs- und Anonymisierungsprozess erscheint ein Statistikfenster, welches Auskunft zu den Resultaten dieser Validierung gibt. In dieser Übersicht werden nur Fehlertypen angezeigt, die mit einer "Redflag" gekennzeichnet sind. Im IMPI-Tool werden folgende Validierungsregeln angewendet:
+
 1. TransactionDate is missing, RedFlag: true
 2. TransactionDate Format ≠ Date, RedFlag: true
 3. TransactionDate is not in the previous quarter, RedFlag: true

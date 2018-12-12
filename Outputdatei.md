@@ -1,4 +1,4 @@
-xxxx
+In der Outputdatei werden die Transaktionsdaten aus der Inputdatei und die Lageinformationen aus der GWR/GEO-Datei vereinigt. In der Outputdatei sind keine Adressen oder sonstigen Objektidentifikatoren mehr enthalten. Standardmässig wird ein Semikolon als Separator und 'utf8' als Encoding verwendet.
 
 Die Definition der Felder:
 			

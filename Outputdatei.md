@@ -12,7 +12,7 @@ Die Definition der Felder:
 | CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | 1=Geschosswohnung<br/> 2=Attikawohnung<br/> 3=Gartenwohnung<br/> 4=Loft<br/> 5=Andere                                        |
 | PrimaryOrSecondaryHome | Nomenklatur | Erst- bzw. Zweitwohnung          | 1=Erstwohnung<br/> 2=Zweitwohnung                                                                                |
 | OwnerOccupiedOrRented  | Nomenklatur | selbstgenutzt bzw. vermietet     | 1=selbstgenutzt<br/> 2=vermietet                                                                                 |
-| YearOfConstruction     | Number(4)| Baujahr               | 1=vor 1919<br/> 2=1919 bis 1945<br/> 3=1946 bis 1970<br/> 4=1971 bis 1990<br/> 5=1991 bis 2005<br/> 6=2006 bis 2015<br/> 7=nach 2015 |
+| YearOfConstruction     | Nomenklatur | Baujahr               | 1=vor 1919<br/> 2=1919 bis 1945<br/> 3=1946 bis 1970<br/> 4=1971 bis 1990<br/> 5=1991 bis 2005<br/> 6=2006 bis 2015<br/> 7=nach 2015 |
 | LandArea               | Number(6)   | Grundstückfläche (bei Einfamilienhäusern) |
 | VolumeOfBuilding       | Number(6)   | Kubatur (bei Einfamilienhäusern)          |
 | NetLivingArea          | Number(6)   | Nettowohnfläche                           |
@@ -35,7 +35,7 @@ Die Definition der Felder:
 | MountainView   | Nomenklatur | Anzahl sichtbare Berggipfel | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
 | DistanceToLakes| Nomenklatur | Distanz zum nächsten See in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToRivers| Nomenklatur | Distanz zum nächsten Fluss in Meter | 1=0 bis 100m<br/> 2=über 100m |
-| DistanceToHigh Voltage Power Lines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |
+| DistanceToHighVoltagePowerLines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |
 |Fehlertyp Validierung| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
 | MatchingType | Nomenklatur |   | 1=objektgenaues Matching<br/> 2=Matching Strassenmitte<br/> 3=Matching PLZ<br/> 4=kein Matching möglich|
 

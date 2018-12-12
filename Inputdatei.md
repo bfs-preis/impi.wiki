@@ -1,4 +1,4 @@
-In der Inputdatei erfasst der Berichterstatter Informationen zu den Immobilientransaktionen des vergangenen Quartals. Dazu gehören neben dem Transaktionsdatum und dem -preis auch Informationen zu den physischen Eigenschaften (Strukturvariablen) und der Nutzung der Objekte.Bei der Inputdatei handelt es sich um eine csv-Datei.
+In der Inputdatei erfasst der Berichterstatter Informationen zu den Immobilientransaktionen des vergangenen Quartals. Dazu gehören neben dem Transaktionsdatum und dem -preis auch Angaben zu den physischen Eigenschaften (Strukturvariablen) und der Nutzung der Objekte. Bei der Inputdatei handelt es sich um eine csv-Datei.
 Standardmässig wird ein Semikolon als Separator und 'utf8' als Encoding verwendet. Die erste Zeile muss aus den Feldnamen bestehen.
 
 Die Definition der Felder:

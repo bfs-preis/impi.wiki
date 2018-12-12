@@ -1,5 +1,3 @@
-# Spezifikation Input Datei
-
 Die Input Datei ist eine CSV Datei.
 Standartmässig wird ein ';' als Separator und 'utf8' als Encoding verwendet.
 Die erste Zeile muss aus den Feldnamen bestehen.

@@ -1,6 +1,5 @@
 
-***
-Welcome to the impi wiki!
+
 
 Inhalt
 - [IMPI-Tool](#impi-tool)

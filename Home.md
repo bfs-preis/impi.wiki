@@ -90,9 +90,9 @@ Options:
 
 ## result
 
-Zeigt die Graphische Resultat Übersicht einer Output Datei an.
+Zeigt die Graphische Resultat Übersicht einer Outputdatei an.
 
-Wenn keine Output Datei angeben wird, muss zuerst eine ausgewählt werden (FileOpenDialog).
+Wenn keine Outputdatei angeben wird, muss zuerst eine ausgewählt werden (FileOpenDialog).
 
 ```
 IMPI.exe result {File} {Options} 

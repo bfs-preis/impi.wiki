@@ -23,7 +23,7 @@ Beim IMPI-Tool handelt es sich um eine «Stand alone»-Software. Sein Betrieb er
 Die Berichterstatter bereiten quartalsweise die Informationen zu den Immobilientransaktionen des vergangenen Quartals in Form einer csv-Datei vor ([Inputdatei](Inputdatei)). Diese wird anschliessend zusammen mit der [GWR/GEO-Datei](GWR-GEO-Datei), welche das BFS jeweils im Vorfeld den Banken zukommen lässt, in das IMPI-Tool eingelesen. Das Tool validiert die Eingangsdaten ([Validierung](Validierung)) und reichert sie mit Informationen aus der GWR/GEO-Datei an. Die resultierende [Outputdatei](Outputdatei) enthält keine Objektadressen mehr und ist anschliessend bereit für den Versand an das BFS. 
 
 # Download
-Der Neuste Release kann unter <https://github.com/bfs-preis/impi/releases> runtergeladen werden.
+Der Neuste Release kann unter <https://github.com/bfs-preis/impi/releases> heruntergeladen werden.
 
 | Dateien                        | Type           |
 | ------------------------------ | -------------- |
@@ -34,18 +34,17 @@ Der Neuste Release kann unter <https://github.com/bfs-preis/impi/releases> runte
 
 ## Version Windows
 
+### Manuell
+Die Datei `impi-win-build.zip` herunterladen und entpacken.
+
+Danach die Datei `ImPi.exe` starten. (Eventuell muss die Datei noch Unblocked werden -->Properties-->Unblock)
+
 ### Setup
-Die Datei `ImPI.Setup.{version}.exe` runterladen.(Eventuel muss die Datei noch Unblocked werden -->Properties-->Unblock)
+Die Datei `IMPI.Setup.{version}.exe` herunterladen. (Eventuell muss die Datei noch Unblocked werden -->Properties-->Unblock)
 
 Danach das Setup starten. (Wird unter `{SystemDrive}:\Users\{Benutzer}\AppData\Local\Programs\impi` installiert)
 
 Danach kann das Programm via StartMenu gestartet werden.
-
-
-### Manuell
-Die Datei `impi-win-build.zip` runterladen und entpacken.
-
-Danach die Datei `ImPi.exe` starten. (Eventuel muss die Datei noch Unblocked werden -->Properties-->Unblock)
 
 ## Version Linux
 

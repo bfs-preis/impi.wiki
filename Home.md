@@ -29,7 +29,7 @@ Der Neuste Release kann unter <https://github.com/bfs-preis/impi/releases> herun
 | ------------------------------ | -------------- |
 | impi-{version}-x86_64.AppImage | Linux AppImage |
 | impi-win-build.zip             | Windows Build  |
-| ImPI.Setup.{version}.exe       | Windows Setup  |
+| IMPI.Setup.{version}.exe       | Windows Setup  |
 
 
 ## Version Windows
@@ -37,7 +37,7 @@ Der Neuste Release kann unter <https://github.com/bfs-preis/impi/releases> herun
 ### Manuell
 Die Datei `impi-win-build.zip` herunterladen und entpacken.
 
-Danach die Datei `ImPi.exe` starten. (Eventuell muss die Datei noch Unblocked werden -->Properties-->Unblock)
+Danach die Datei `IMPI.exe` starten. (Eventuell muss die Datei noch Unblocked werden -->Properties-->Unblock)
 
 ### Setup
 Die Datei `IMPI.Setup.{version}.exe` herunterladen. (Eventuell muss die Datei noch Unblocked werden -->Properties-->Unblock)
@@ -61,14 +61,14 @@ Danach kann die Datei ausgeführt werden.
 Zeigt die Kommandozeilen Hilfe an.
 
 ```
-ImPI.exe --help
+IMPI.exe --help
 ```
 
 ## cli
-Startet ImPI im Kommandlinemode. Dazu müssen die benötigten Argumente übergeben werden.
+Startet IMPI im Kommandlinemode. Dazu müssen die benötigten Argumente übergeben werden.
 
 ```
-ImPI.exe cli {Options}                                                       
+IMPI.exe cli {Options}                                                       
                                                                            
 Options:                                                                        
   --loglevel, -l         sets the loglevel for file and console ('error','warn', 'info', 'verbose', 'debug', 'silly')[default: "error"]
@@ -95,7 +95,7 @@ Zeigt die Graphische Resultat Übersicht einer Output Datei an.
 Wenn keine Output Datei angeben wird, muss zuerst eine ausgewählt werden (FileOpenDialog).
 
 ```
-ImPI.exe result {File} {Options} 
+IMPI.exe result {File} {Options} 
 
 Positionals:
   file  a result zip File                                 [string] [default: ""]

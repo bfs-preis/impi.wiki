@@ -49,9 +49,9 @@ Danach kann das Programm via StartMenu gestartet werden.
 ## Version Linux
 
 ### AppImage
-Die Datei `impi-{version}-x86_64.AppImage` runterladen.
+Die Datei `impi-{version}-x86_64.AppImage` herunterladen.
 
-Das Datei muss ausführbar gemacht werden. (`chmod a+x impi-{version}-x86_64.AppImage`)
+Die Datei muss ausführbar gemacht werden. (`chmod a+x impi-{version}-x86_64.AppImage`)
 
 Danach kann die Datei ausgeführt werden.
 

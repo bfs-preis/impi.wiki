@@ -30,6 +30,7 @@ Die Definition der Felder in der Tabelle Buildings:
 <br/>
 Die Definition der Felder in der Tabelle CenterStreets:
 
+
 | Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
 | :---- | :---- | :---- | :---- |
 | Street                 | String(200) | Strasse |
@@ -40,6 +41,7 @@ Die Definition der Felder in der Tabelle CenterStreets:
 <br/>
 Die Definition der Felder in der Tabelle CenterCommunities:
 
+
 | Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                        |
 | :---- | :---- | :---- | :---- |
 | ZipCode                | Number(4)   | PLZ           |
@@ -48,6 +50,7 @@ Die Definition der Felder in der Tabelle CenterCommunities:
 
 <br/>
 Die Definition der Felder in der Tabelle AlternativeZipcodes:
+
 
 | Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
 | :---- | :---- | :---- | :---- |

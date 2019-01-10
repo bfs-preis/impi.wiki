@@ -8,10 +8,10 @@ Die Definition der Felder:
 | :--- | :--- | :--- | :--- |
 | TransactionDate        | String (DD.MM.YYYY)        | Transaktionsdatum                         |
 | Price                  | Number(,2)  | Finaler Kaufpreis                         |
-| Street                 | String(200) | Objekt-Identifikator (Strasse)            |
-| StreetNumber           | String(10)  | Objekt-Identifikator (Strassennummer)     |
-| ZipCode                | Number(4)   | Objekt-Identifikator (PLZ)                |
-| Community              | String(200) | Objekt-Identifikator (Ort)                |
+| Street                 | String(200) | Strasse           |
+| StreetNumber           | String(10)  | Strassennummer     |
+| ZipCode                | Number(4)   | PLZ                |
+| Community              | String(200) | Ort                |
 | ObjectType             | Nomenklatur | Objektart                                 | 1=Einfamilienhaus<br/> 2=Eigentumswohnung                                                                        |
 | SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | 1=Freistehend<br/> 2=Doppelhaushälfte<br/> 3=Reiheneckhaus<br/> 4=Reihenmittelhaus<br/> 5=Terrassenhaus<br/> 6=Andere            |
 | CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | 1=Geschosswohnung<br/> 2=Attikawohnung<br/> 3=Gartenwohnung<br/> 4=Loft<br/> 5=Andere                                        |

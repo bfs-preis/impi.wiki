@@ -1,5 +1,6 @@
 Die GWR/GEO-Datei ist ein Datenbankfile, welches vier verschiedene Tabellen umfasst. Wobei die Tabelle "Buildings" die Haupttabelle ist, die auch die Grundlage für das Matching darstellt. Darin sind die Adressen sämtlicher relevanter Immobilien in der Schweiz samt der dazugehörigen Lagevariablen enthalten. Die Adressen kommen aus dem Eidgenössischen Gebäude- und Wohnungsregister (GWR). Die Lagevariablen stammen aus öffentlich zugänglichen Geodatensätzen. Das BFS stellt sicher, dass in der Tabelle Buildings keine Kombination der Variablen weniger als drei Mal vorkommt. Bei den drei Tabellen "CenterStreets", "CenterCommunities" und "AlternativeZipcodes" handelt es sich um Hilfstabellen, die einzig für das Matching aber nicht für die Anonymisierung von Bedeutung sind. 
 <br/>
+<br/>
 Die Definition der Felder in der Tabelle Buildings:
 <br/>		
 		

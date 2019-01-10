@@ -90,7 +90,7 @@ Options:
 
 ## result
 
-Zeigt die Graphische Resultat Übersicht einer Outputdatei an.
+Zeigt die graphische Resultatübersicht einer Outputdatei an.
 
 Wenn keine Outputdatei angegeben wird, muss zuerst eine ausgewählt werden (FileOpenDialog).
 

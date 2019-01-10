@@ -2,8 +2,7 @@ Die GWR/GEO-Datei ist ein Datenbankfile, welches vier verschiedene Tabellen umfa
 <br/>
 <br/>
 Die Definition der Felder in der Tabelle Buildings:
-<br/>	
-<br/>	
+<br/>		
 		
 | Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
 | :---- | :---- | :---- | :---- |

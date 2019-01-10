@@ -15,8 +15,8 @@ Die Definition der Felder:
 | ObjectType             | Nomenklatur | Objektart                                 | 1=Einfamilienhaus<br/> 2=Eigentumswohnung                                                                        |
 | SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | 1=Freistehend<br/> 2=Doppelhaushälfte<br/> 3=Reiheneckhaus<br/> 4=Reihenmittelhaus<br/> 5=Terrassenhaus<br/> 6=Andere            |
 | CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | 1=Geschosswohnung<br/> 2=Attikawohnung<br/> 3=Gartenwohnung<br/> 4=Loft<br/> 5=Andere                                        |
-| PrimaryOrSecondaryHome | Nomenklatur | Nutzung: Erst- bzw. Zweitwohnung          | 1=Erstwohnung<br/> 2=Zweitwohnung                                                                                |
-| OwnerOccupiedOrRented  | Nomenklatur | Nutzung: selbstgenutzt bzw. vermietet     | 1=selbstgenutzt<br/> 2=vermietet                                                                                 |
+| PrimaryOrSecondary<br/>Home | Nomenklatur | Nutzung: Erst- bzw. Zweitwohnung          | 1=Erstwohnung<br/> 2=Zweitwohnung                                                                                |
+| OwnerOccupiedOr<br/>Rented  | Nomenklatur | Nutzung: selbstgenutzt bzw. vermietet     | 1=selbstgenutzt<br/> 2=vermietet                                                                                 |
 | YearOfConstruction     | Number(4)| Baujahr               | |
 | LandArea               | Number(6)   | Grundstückfläche (bei Einfamilienhäusern) |
 | VolumeOfBuilding       | Number(6)   | Kubatur (bei Einfamilienhäusern)          |

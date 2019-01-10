@@ -40,7 +40,7 @@ Die Definition der Felder in der Tabelle CenterStreets:
 
 Die Definition der Felder in der Tabelle CenterCommunities:
 
-| Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
+| Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                        |
 | :---- | :---- | :---- | :---- |
 | ZipCode                | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |
 | Community              | String(200) | Objekt-Identifikator<br/> (Ort)           |

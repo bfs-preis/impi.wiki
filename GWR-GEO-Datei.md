@@ -28,6 +28,34 @@ Die Definition der Felder in der Tabelle Buildings:
 | YearOfConstruction_GWR| Nomenklatur |Kategorisiertes Baujahr aus dem GWR. Wird nicht in das Outputfile geschrieben | 1=vor 1919<br/> 2=1919 bis 1945<br/> 3=1946 bis 1970<br/> 4=1971 bis 1990<br/> 5=1991 bis 2005<br/> 6=2006 bis 2015<br/> 7=nach 2015 |
 
 
+Die Definition der Felder in der Tabelle CenterStreets:
+
+| Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
+| :---- | :---- | :---- | :---- |
+| Street                 | String(200) | Objekt-Identifikator (Strasse) |
+| ZipCode                | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |
+| Community              | String(200) | Objekt-Identifikator<br/> (Ort)           |
+| EGID			 | Number(,0)  | Eidgenössischer Gebäudeidentifikator      |
+
+
+Die Definition der Felder in der Tabelle CenterCommunities:
+
+| Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
+| :---- | :---- | :---- | :---- |
+| ZipCode                | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |
+| Community              | String(200) | Objekt-Identifikator<br/> (Ort)           |
+| EGID			 | Number(,0)  | Eidgenössischer Gebäudeidentifikator      |
+
+
+Die Definition der Felder in der Tabelle AlternativeZipcodes:
+
+| Feld                   | Type        | Beschreibung                   | Nomenklatur                                                                   |
+| :---- | :---- | :---- | :---- |
+| ZipCode original       | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |
+| ZipCode alternativ     | Number(4)   | Objekt-Identifikator<br/> (PLZ)           |
+
+
+
 
 
 

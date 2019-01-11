@@ -27,15 +27,64 @@ Ensuite démarrer le fichier IMPI.exe (éventuellement il faut d’abord débloq
 
 ### Setup
 
-Télécharger le fichier IMPI.Setup.{version}.exe (éventuellement il faut d’abord débloquer le fichier --> Properties --> Unblock).
-Ensuite démarrer le Setup (il est installé sous {SystemDrive}:\Users\{Benutzer}\AppData\Local\Programs\impi).
+Télécharger le fichier `IMPI.Setup.{version}.exe` (éventuellement il faut d’abord débloquer le fichier --> Properties --> Unblock).
+Ensuite démarrer le Setup (il est installé sous `{SystemDrive}:\Users\{Benutzer}\AppData\Local\Programs\impi`).
 Après, le logiciel peut être démarré par le menu de démarrage.
 
 ## Version Linux
 
 ### AppImage
 
-Télécharger le fichier impi-{version}-x86_64.AppImage.
-Le fichier doit être exécutable (chmod a+x impi-{version}-x86_64.AppImage).
+Télécharger le fichier `impi-{version}-x86_64.AppImage`.
+Le fichier doit être exécutable (`chmod a+x impi-{version}-x86_64.AppImage`).
 Ensuite le fichier peut être exécuté.
 
+# Ligne de commande
+
+## Aide (Help)
+Montre l’aide de la ligne de commande.
+
+```
+IMPI.exe --help
+```
+
+## Cli
+Démarre IMPI en mode ligne de commande. Pour ce faire, il faut transmettre les arguments nécessaires.
+
+```
+IMPI.exe cli {Options}                                                       
+                                                                           
+Options:                                                                        
+  --loglevel, -l         sets the loglevel for file and console ('error','warn', 'info', 'verbose', 'debug', 'silly')[default: "error"]
+
+  --help                 Show help                                     [boolean]
+
+  --version              Show version number                           [boolean]
+
+  --dbfile, --db         the geo db file from BFS            [string] [required]
+
+  --inputcsvfile, --csv  the input file                      [string] [required]
+
+  --outputdir, --out     the output directory (defaults to current directoy)[string] [default: "."]
+
+  --csvencoding, --enc   the encoding used in the input csv file('utf8','ansi','macintosh') [string] [default: "utf8"]
+
+  --csvseparator, --sep  the separator char used in the input csv file [string] [default: ";"]
+```
+
+## Result
+Affiche l’aperçu graphique du résultat d’un fichier de sortie.
+Si aucun fichier de sortie n’est indiqué, il faut d’abord en choisir un (FileOpenDialog).
+
+```
+IMPI.exe result {File} {Options} 
+
+Positionals:
+  file  a result zip File                                 [string] [default: ""]
+
+Options:
+  --loglevel, -l  sets the loglevel for file and console ('error', 'warn','info', 'verbose', 'debug', 'silly')[default: "error"]
+  --help          Show help                                            [boolean]
+  --version       Show version number                                  [boolean]
+  ```
+***

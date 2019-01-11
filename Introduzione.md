@@ -11,7 +11,8 @@ L'ultima versione del software può essere scaricata da <https://github.com/bfs-
 
 | File                           | Tipo           |
 | ------------------------------ | -------------- |
-| impi-{version}-x86_64.AppImage | Linux AppImage |
+| impi-{version}-x86.AppImage | Linux AppImage 32bit|
+| impi-{version}-x86_64.AppImage | Linux AppImage 64bit|
 | impi-win-build.zip             | Windows Build  |
 | IMPI.Setup.{version}.exe       | Windows Setup  |
 

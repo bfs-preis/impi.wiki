@@ -28,7 +28,7 @@ Ensuite démarrer le fichier IMPI.exe (éventuellement il faut d’abord débloq
 ### Setup
 
 Télécharger le fichier `IMPI.Setup.{version}.exe` (éventuellement il faut d’abord débloquer le fichier --> Properties --> Unblock).
-Ensuite démarrer le Setup (il est installé sous `{SystemDrive}:\Users\{Benutzer}\AppData\Local\Programs\impi`).
+Ensuite démarrer le Setup (il est installé sous `{SystemDrive}:\Users\{Utilisateur}\AppData\Local\Programs\impi`).
 Après, le logiciel peut être démarré par le menu de démarrage.
 
 ## Version Linux

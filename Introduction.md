@@ -22,7 +22,7 @@ La version plus récente peut être téléchargée à l’adresse https://github
 
 ### Manuellement
 
-Télécharger et décompresser (dézipper) le fichier impi-win-build.zip.
+Télécharger et décompresser (dézipper) le fichier `impi-win-build.zip`.
 Ensuite démarrer le fichier IMPI.exe (éventuellement il faut d’abord débloquer le fichier -->Properties-->Unblock).
 
 ### Setup

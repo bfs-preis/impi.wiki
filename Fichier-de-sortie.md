@@ -33,8 +33,8 @@ Définition des champs :
 | PublicTransportQuality | Nomenclature | Qualité de desserte par les transports publics | 1=Classe A<br/> 2=Classe B<br/> 3=Classe C<br/> 4=Classe D<br/> 5=Classe E |
 | NoiseExposure | Nomenclature | Exposition au bruit (en décibels) | 1=0 jusqu'à 45db<br/>  2=plus de 45 jusqu'à 52db<br/> 3=plus de 52db |
 | Slope          | Nomenclature | Déclivité du terrain | 1=0 jusqu'à 4 degrés<br/> 2=plus de 4 jusqu'à 9 degrés<br/> 3=plus de 9 degrés|
-| Exposure       | Nomenclature | Exposition du terrain (selon les points cardinaux) | nord, nord-ouest, est, nord-est<br/> 2=ouest, sud-ouest, sud, sud-est |
-| LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha |
+| Exposure       | Nomenclature | Exposition du terrain (selon les points cardinaux) | 1=nord, nord-ouest, est, nord-est<br/> 2=ouest, sud-ouest, sud, sud-est |
+| LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0 jusqu'à 100ha<br/> 2=plus de 100 0 jusqu'à 600ha<br/> 3=plus de 600ha |
 | MountainView   | Nomenclature | Nombre de sommets visibles | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
 | DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |

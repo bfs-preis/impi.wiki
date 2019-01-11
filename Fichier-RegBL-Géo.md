@@ -3,7 +3,6 @@ La table « Buildings » en est la table principale et représente la base pour 
 
 Définition des champs de la table « Buildings » :
 <br/>
-<br/>
 
 | Champs                   | Type        | Description                              | Nomenclature                                                                                                  |
 | :--- | :--- | :--- | :--- |

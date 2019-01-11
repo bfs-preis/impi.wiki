@@ -37,5 +37,40 @@ Définition des champs de la table « Buildings » :
 | DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
 | DistanceToHighVoltage<br/>PowerLines| Nomenclature | Distance jusqu'à la ligne à haute tension la plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
 
+<br/>
+Définition des champs de la table « CenterStreets »:
+<br/>
+<br/>
+
+| Champs                   | Type        | Description                              | Nomenclature                                                                                                  |
+| Street                 | String(200) | Rue |
+| ZipCode                | Number(4)   | NPA          |
+| Community              | String(200) | Lieu           |
+| EGID			 | Number(,0)  | Identificateur fédéral de bâtiment      |
+
+<br/>
+Définition des champs de la table « CenterCommunities »:
+<br/>
+<br/>
+
+| Champs                   | Type        | Description                              | Nomenclature                                                                                                  |
+| :---- | :---- | :---- | :---- |
+| ZipCode                | Number(4)   | NPA           |
+| Community              | String(200) | Lieu           |
+| EGID			 | Number(,0)  | Identificateur fédéral de bâtiment     |
+
+<br/>
+Définition des champs de la table « AlternativeZipcodes »:
+<br/>
+<br/>
+
+| Champs                   | Type        | Description                              | Nomenclature                                                                                                  |
+| :---- | :---- | :---- | :---- |
+| ZipCode original       | Number(4)   | NPA           |
+| ZipCode alternativ     | Number(4)   | NPA          |
+
+
+
+
 
 

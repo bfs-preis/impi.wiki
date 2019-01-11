@@ -1,0 +1,2 @@
+Nel file di input, il fornitore dei dati compila le informazioni sulle transazioni immobiliari del trimestre precedente. Oltre alla data e al prezzo della transazione sono incluse informazioni sulle proprietà fisiche (variabili strutturali) e sull'utilizzo degli immobili. Il file di input è un file csv. Per impostazione predefinita il punto e virgola è usato come separatore e “utf8” per la codifica. La prima riga deve essere composta dai nomi dei campi.
+La definizione dei campi:

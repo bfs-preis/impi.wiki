@@ -1,9 +1,11 @@
 Le fichier RegBL/Géo est un fichier base de données qui comprends quatre tables.
 La table « Buildings » en est la table principale et représente la base pour les enrichissements. Il contient les adresses de tous les immeubles pertinents de Suisse et les variables de localisation correspondantes. Les adresses sont issues du Registre fédéral bâtiments et logements (RegBL). Les variables de localisation proviennent de sources publiques de données géolocalisées. L’OFS assure qu’aucune combinaison de variables n’apparaisse moins que trois fois dans la table « Buildings ». Pour les trois autres tables « CenterStreets », « CenterCommunities » et « AlternativeZipcodes », il s’agit de tables d’appui qui servent à lier les données mais pas à leur anonymisation.
 
+<br/>
+<br/>
 Définition des champs de la table « Buildings » :
-
-Définition des champs :
+<br/>
+<br/>
 
 | Champs                   | Type        | Description                              | Nomenclature                                                                                                  |
 | :--- | :--- | :--- | :--- |

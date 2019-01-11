@@ -1,0 +1,2 @@
+I dati di transazione del file di input e le informazioni sulla posizione del file REA/GEO sono combinati nel file di output. I dati di input sono arricchiti dai dati geolocalizzati tramite gli indirizzi degli immobili. Tuttavia, il file di output non contiene indirizzi o altri identificatori degli immobili. Per impostazione predefinita il punto e virgola è usato come separatore e il file è codificato “utf8”.
+La definizione dei campi:

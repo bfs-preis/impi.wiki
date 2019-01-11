@@ -25,22 +25,22 @@ Définition des champs :
 | ConstructionQuality    | Nomenclature | Qualité de la construction                | 1=faible<br/> 2=moyenne<br/> 3=bonne<br/> 4= très bonne                                                            |
 | PropertyCondition      | Nomenclature | Etat du bâtiment                            | 1=mauvais<br/> 2=non-rénové<br/> 3=rénové<br/> 4=comme neuf                                                                 |
 | Canton             	 |  Nomenclature | Canton                         | 1=Zürich<br/> 2=Bern<br/> 3=Luzern<br/> 4=Uri<br/> 5=Schwyz<br/> 6=Obwalden<br/> 7=Nidwalden<br/> 8=Glarus<br/> 9=Zug<br/> 10=Fribourg<br/> 11=Solothurn<br/> 12=Basel-Stadt<br/> 13=Basel-Landschaft<br/> 14=Schaffhausen<br/> 15=Appenzell Ausserrhoden<br/> 16=Appenzell Innerrhoden<br/> 17=St. Gallen<br/> 18=Graubünden<br/> 19=Aargau<br/> 20=Thurgau<br/> 21=Ticino<br/> 22=Vaud<br/> 23=Valais<br/> 24=Neuchâtel<br/> 25=Genève<br/> 26=Jura |
-| MajorStatisticalRegion | Nomenklatur | Grande région               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Suisse du Nord-Oues<br/> 4=Zürich<br/> 5=Suisse orientale<br/> 6=Suisse centrale<br/> 7=Ticino |
-| CommunityType          | Nomenklatur | Gemeindetyp    | 1=Commune urbaine d'une grande agglomération<br/> 2=Commune urbaine d'une agglomération moyenne<br/> 3=Commune urbaine d'une petite ou hors agglomération<br/> 4=Commune périurbaine de forte densité<br/> 5=Commune périurbaine de moyenne densité<br/> 6=Commune périurbaine de faible densité<br/> 7=Commune d'un centre rural<br/> 8=Commune rurale en situation centrale<br/> 9=Commune rurale périphérique |
-| SecondAppartement<br/>Quota | Boolean     | Zweitwohnungsquote der Gemeinde (über 20%) |  |
-| TaxBurden              | Nomenklatur | Steuerbelastung pro Gemeinde in % | 1=0 bis 5.4%<br/>  2=über 5.4 bis 6.8%<br/> 3=über 6.8% |
-| TravelTimeToCenters    | Nomenklatur | Reisezeit zu Zentren in Minuten | 1=0 bis 11min<br/> 2=über 11 bis 18min<br/> 3=über 18min |
-| PublicTransportQuality | Nomenklatur | ÖV-Güteklasse | 1=Klasse A<br/> 2=Klasse B<br/> 3=Klasse C<br/> 4=Klasse D<br/> 5=Klasse E |
-| NoiseExposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
-| Slope          | Nomenklatur | Hangneigung | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3über 9 Grad|
-| Exposure       | Nomenklatur | Exposition (Himmelsrichtungen) | 1=Nord, Nordwest, Ost, Nordost<br/> 2=West, Südwest, Süd, Südost |
-| LakeView       | Nomenklatur | Sichtbare Seefläche (in ha) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha |
-| MountainView   | Nomenklatur | Anzahl sichtbare Berggipfel | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
-| DistanceToLakes| Nomenklatur | Distanz zum nächsten See in Meter | 1=0 bis 100m<br/> 2=über 100m |
-| DistanceToRivers| Nomenklatur | Distanz zum nächsten Fluss in Meter | 1=0 bis 100m<br/> 2=über 100m |
-| DistanceToHighVoltage<br/>PowerLines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |
-|Fehlertyp Validierung| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
-| MatchingType | Nomenklatur |   | 0=objektgenaues Matching<br/> 1=Matching Strassenmitte<br/> 2=Matching PLZ<br/> 3 und 4=kein Matching möglich|
+| MajorStatisticalRegion | Nomenclature | Grande région               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Suisse du Nord-Oues<br/> 4=Zürich<br/> 5=Suisse orientale<br/> 6=Suisse centrale<br/> 7=Ticino |
+| CommunityType          | Nomenclature | Type de commune    | 1=Commune urbaine d'une grande agglomération<br/> 2=Commune urbaine d'une agglomération moyenne<br/> 3=Commune urbaine d'une petite ou hors agglomération<br/> 4=Commune périurbaine de forte densité<br/> 5=Commune périurbaine de moyenne densité<br/> 6=Commune périurbaine de faible densité<br/> 7=Commune d'un centre rural<br/> 8=Commune rurale en situation centrale<br/> 9=Commune rurale périphérique |
+| SecondAppartement<br/>Quota | Boolean     | Proportion de résidences secondaires (au dessus 20%) |  |
+| TaxBurden              | Nomenclature | Charge fiscale par commune (en %) | 1=0 bis 5.4%<br/>  2=über 5.4 bis 6.8%<br/> 3=über 6.8% |
+| TravelTimeToCenters    | Nomenclature | Temps de trajet aux centres (en minutes) | 1=0 bis 11min<br/> 2=über 11 bis 18min<br/> 3=über 18min |
+| PublicTransportQuality | Nomenclature | Qualité de desserte par les transports publics | 1=Klasse A<br/> 2=Klasse B<br/> 3=Klasse C<br/> 4=Klasse D<br/> 5=Klasse E |
+| NoiseExposure | Nomenclature | Exposition au bruit (en décibels) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
+| Slope          | Nomenclature | Déclivité du terrain | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3über 9 Grad|
+| Exposure       | Nomenclature | Exposition du terrain (selon les points cardinaux) | 1=Nord, Nordwest, Ost, Nordost<br/> 2=West, Südwest, Süd, Südost |
+| LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha |
+| MountainView   | Nomenclature | Nombre de sommets visibles | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
+| DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
+| DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
+| DistanceToHighVoltage<br/>PowerLines| Nomenclature | Distance jusqu'à la ligne à haute tension la plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
+|Fehlertyp Validierung| Text     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
+| MatchingType | Nomenclature |   | 0=Appariement précis<br/> 1=Appariement au milieu de la rue<br/> 2=Appariement au centre du NPA<br/> 3 und 4=Appariement pas possible|
 
 
  

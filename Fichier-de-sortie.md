@@ -30,16 +30,16 @@ Définition des champs :
 | SecondAppartement<br/>Quota | Boolean     | Proportion de résidences secondaires (au dessus 20%) |  |
 | TaxBurden              | Nomenclature | Charge fiscale par commune (en %) | 1=0 bis 5.4%<br/>  2=über 5.4 bis 6.8%<br/> 3=über 6.8% |
 | TravelTimeToCenters    | Nomenclature | Temps de trajet aux centres (en minutes) | 1=0 bis 11min<br/> 2=über 11 bis 18min<br/> 3=über 18min |
-| PublicTransportQuality | Nomenclature | Qualité de desserte par les transports publics | 1=Klasse A<br/> 2=Klasse B<br/> 3=Klasse C<br/> 4=Klasse D<br/> 5=Klasse E |
+| PublicTransportQuality | Nomenclature | Qualité de desserte par les transports publics | 1=Classe A<br/> 2=Classe B<br/> 3=Classe C<br/> 4=Classe D<br/> 5=Classe E |
 | NoiseExposure | Nomenclature | Exposition au bruit (en décibels) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
-| Slope          | Nomenclature | Déclivité du terrain | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3über 9 Grad|
+| Slope          | Nomenclature | Déclivité du terrain | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3=über 9 Grad|
 | Exposure       | Nomenclature | Exposition du terrain (selon les points cardinaux) | 1=Nord, Nordwest, Ost, Nordost<br/> 2=West, Südwest, Süd, Südost |
 | LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha |
 | MountainView   | Nomenclature | Nombre de sommets visibles | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
 | DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToHighVoltage<br/>PowerLines| Nomenclature | Distance jusqu'à la ligne à haute tension la plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
-|Fehlertyp Validierung| Text     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
+|Type de faute validation| Text     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
 | MatchingType | Nomenclature |   | 0=Appariement précis<br/> 1=Appariement au milieu de la rue<br/> 2=Appariement au centre du NPA<br/> 3 und 4=Appariement pas possible|
 
 

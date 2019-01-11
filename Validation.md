@@ -41,9 +41,9 @@ Le logiciel IMPI valide les données d’entrée du fournisseur. Après le proce
 39. NumberOfParkings < zero, RedFlag: false
 40. NumberOfParkings Format ≠ Number(2), RedFlag: false
 41. ConstructionQuality is missing, RedFlag: false
-42. ConstructionQuality ≠ faible, moyenne, bonne, très bonne, RedFlag: false
+42. ConstructionQuality ≠ faible, moyenne, bonne or très bonne, RedFlag: false
 43. PropertyCondition is missing, RedFlag: false
-44. PropertyCondition ≠ mauvais, non-rénové, renové, comme neuf, RedFlag: false
+44. PropertyCondition ≠ mauvais, non-rénové, renové or comme neuf, RedFlag: false
 45. PrimaryOrSecondaryHome is missing, RedFlag: false
 46. PrimaryOrSecondaryHome ≠ résidence principale or résidence secondaire, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false

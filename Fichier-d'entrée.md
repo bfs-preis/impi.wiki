@@ -15,13 +15,13 @@ Définition des champs :
 | CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
-| YearOfConstruction     | Number(4)| Baujahr               | |
-| LandArea               | Number(6)   | Grundstückfläche (bei Einfamilienhäusern) |
-| VolumeOfBuilding       | Number(6)   | Kubatur (bei Einfamilienhäusern)          |
-| NetLivingArea          | Number(6)   | Nettowohnfläche                           |
-| NumberOfRooms          | Number(2,1)   | Anzahl Zimmer                             |
-| NumberOfBathrooms      | Number(2)   | Anzahl Nasszellen                         |
-| NumberOfParkings       | Number(2)   | Anzahl Parkplätze                         |
+| YearOfConstruction     | Number(4)| Année de construction               | |
+| LandArea               | Number(6)   | Superficie du terrain en m2 selon la norme SIA 416 (pour les maisons) |
+| VolumeOfBuilding       | Number(6)   | Cubage en m3 selon la norme SIA 416 (pour les maisons)   |
+| NetLivingArea          | Number(6)   | Surface nette habitable                        |
+| NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
+| NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
+| NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |
 | ConstructionQuality    | Nomenklatur | Ausbaustandard                            | 1=schlecht<br/> 2=durchschnittlich<br/> 3=gut<br/> 4=sehr gut                                                            |
 | PropertyCondition      | Nomenklatur | Gebäudezustand                            | 1=schlecht<br/> 2=intakt<br/> 3=saniert<br/> 4=neuwertig                                                                 |
 

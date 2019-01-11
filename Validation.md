@@ -45,7 +45,7 @@ Le logiciel IMPI valide les données d’entrée du fournisseur. Après le proce
 43. PropertyCondition is missing, RedFlag: false
 44. PropertyCondition ≠ mauvais, non-rénové, renové, comme neuf, RedFlag: false
 45. PrimaryOrSecondaryHome is missing, RedFlag: false
-46. PrimaryOrSecondaryHome ≠ Erstwohnung or Zweitwohnung, RedFlag: false
+46. PrimaryOrSecondaryHome ≠ résidence principale or résidence secondaire, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false
-48. OwnerOccupiedOrRented ≠ selbstgenutzt or vermietet, RedFlag: false
+48. OwnerOccupiedOrRented ≠ logement à usage propre or logement offert en location, RedFlag: false
 

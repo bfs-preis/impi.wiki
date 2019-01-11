@@ -35,11 +35,11 @@ Définition des champs :
 | Slope          | Nomenclature | Déclivité du terrain | 1=0 jusqu'à 4 degrés<br/> 2=plus de 4 jusqu'à 9 degrés<br/> 3=plus de 9 degrés|
 | Exposure       | Nomenclature | Exposition du terrain (selon les points cardinaux) | 1=nord, nord-ouest, est, nord-est<br/> 2=ouest, sud-ouest, sud, sud-est |
 | LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0 jusqu'à 100ha<br/> 2=plus de 100 0 jusqu'à 600ha<br/> 3=plus de 600ha |
-| MountainView   | Nomenclature | Nombre de sommets visibles | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
-| DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
-| DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
-| DistanceToHighVoltage<br/>PowerLines| Nomenclature | Distance jusqu'à la ligne à haute tension la plus proche (en mètres) | 1=0 bis 100m<br/> 2=über 100m |
-|Type de faute validation| Text     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
+| MountainView   | Nomenclature | Nombre de sommets visibles | 1=0 jusqu'à 4 sommets<br/> 2=5 jusqu'à 13 sommets<br/> 3=plus de 13 sommets |
+| DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus de 100m |
+| DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
+| DistanceToHighVoltage<br/>PowerLines| Nomenclature | Distance jusqu'à la ligne à haute tension la plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
+|Type de faute validation| Texte     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
 | MatchingType | Nomenclature |   | 0=Appariement précis<br/> 1=Appariement au milieu de la rue<br/> 2=Appariement au centre du NPA<br/> 3 und 4=Appariement pas possible|
 
 

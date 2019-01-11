@@ -10,7 +10,7 @@ Der Neuste Release kann unter <https://github.com/bfs-preis/impi/releases> herun
 
 | Dateien                        | Type           |
 | ------------------------------ | -------------- |
-| impi-{version}-x86_64.AppImage | Linux AppImage 32bit|
+| impi-{version}-x86.AppImage | Linux AppImage 32bit|
 | impi-{version}-x86_64.AppImage | Linux AppImage 64bit|
 | impi-win-build.zip             | Windows Build  |
 | IMPI.Setup.{version}.exe       | Windows Setup  |

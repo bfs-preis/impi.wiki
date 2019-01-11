@@ -22,6 +22,6 @@ Définition des champs :
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
 | NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |
-| ConstructionQuality    | Nomenklatur | Ausbaustandard                            | 1=schlecht<br/> 2=durchschnittlich<br/> 3=gut<br/> 4=sehr gut                                                            |
-| PropertyCondition      | Nomenklatur | Gebäudezustand                            | 1=schlecht<br/> 2=intakt<br/> 3=saniert<br/> 4=neuwertig                                                                 |
+| ConstructionQuality    | Nomenclature | Qualité de la construction                | 1=faible<br/> 2=moyenne<br/> 3=bonne<br/> 4= très bonne                                                            |
+| PropertyCondition      | Nomenclature | Gebäudezustand                            | 1=schlecht<br/> 2=intakt<br/> 3=saniert<br/> 4=neuwertig                                                                 |
 

@@ -28,11 +28,11 @@ Définition des champs :
 | MajorStatisticalRegion | Nomenclature | Grande région               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Suisse du Nord-Oues<br/> 4=Zürich<br/> 5=Suisse orientale<br/> 6=Suisse centrale<br/> 7=Ticino |
 | CommunityType          | Nomenclature | Type de commune    | 1=Commune urbaine d'une grande agglomération<br/> 2=Commune urbaine d'une agglomération moyenne<br/> 3=Commune urbaine d'une petite ou hors agglomération<br/> 4=Commune périurbaine de forte densité<br/> 5=Commune périurbaine de moyenne densité<br/> 6=Commune périurbaine de faible densité<br/> 7=Commune d'un centre rural<br/> 8=Commune rurale en situation centrale<br/> 9=Commune rurale périphérique |
 | SecondAppartement<br/>Quota | Boolean     | Proportion de résidences secondaires (au dessus 20%) |  |
-| TaxBurden              | Nomenclature | Charge fiscale par commune (en %) | 1= 0 jusqu'à 5.4%<br/>  2=plus de 5.4 jusqu'à 6.8%<br/> 3=plus de 6.8% |
-| TravelTimeToCenters    | Nomenclature | Temps de trajet aux centres (en minutes) | 1=0 bis 11min<br/> 2=über 11 bis 18min<br/> 3=über 18min |
+| TaxBurden              | Nomenclature | Charge fiscale par commune (en %) | 1=0 jusqu'à 5.4%<br/>  2=plus de 5.4 jusqu'à 6.8%<br/> 3=plus de 6.8% |
+| TravelTimeToCenters    | Nomenclature | Temps de trajet aux centres (en minutes) | 1=0 jusqu'à 11min<br/> 2=plus de 11 jusqu'à 18min<br/> 3=plus de 18min |
 | PublicTransportQuality | Nomenclature | Qualité de desserte par les transports publics | 1=Classe A<br/> 2=Classe B<br/> 3=Classe C<br/> 4=Classe D<br/> 5=Classe E |
-| NoiseExposure | Nomenclature | Exposition au bruit (en décibels) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
-| Slope          | Nomenclature | Déclivité du terrain | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3=über 9 Grad|
+| NoiseExposure | Nomenclature | Exposition au bruit (en décibels) | 1=0 jusqu'à 45db<br/>  2=plus de 45 jusqu'à 52db<br/> 3=plus de 52db |
+| Slope          | Nomenclature | Déclivité du terrain | 1=0 jusqu'à 4 degrés<br/> 2=plus de 4 jusqu'à 9 degrés<br/> 3=plus de 9 degrés|
 | Exposure       | Nomenclature | Exposition du terrain (selon les points cardinaux) | 1=Nord, Nordwest, Ost, Nordost<br/> 2=West, Südwest, Süd, Südost |
 | LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0 bis 100ha<br/> 2=100 bis 600ha<br/> 3=über 600ha |
 | MountainView   | Nomenclature | Nombre de sommets visibles | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |

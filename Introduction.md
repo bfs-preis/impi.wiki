@@ -1,0 +1,7 @@
+Logiciel IMPI
+
+Le logiciel « IMPI » a été développé par l’Office fédéral de la statistique (OFS) en collaboration avec l’Association suisse des banquiers (ASB) et est utilisé dans le cadre du relevé de données pour l’Indice suisse des prix de l’immobilier (IMPI). Il permet aux instituts hypothécaires fournisseurs de données une livraison sans adresses, donc anonymisée, des données.
+
+Le logiciel IMPI fonctionne de manière « stand alone ». Son utilisation n’exige aucune intégration dans le système IT de la banque. Il existe une version du logiciel pour le système d’exploitation Windows et une version pour Linux. Le logiciel est « open source », et son code source  est consultable dans son intégralité. Il peut être exploité par l’institut hypothécaire lui-même ou par un tiers (p. ex. mandaté par le fournisseur des données). Le logiciel peut être exploité via une interface utilisateur ou par ligne de commande.
+
+Les fournisseurs de données préparent chaque trimestre les informations concernant les transactions immobilières du dernier trimestre dans la forme d’un fichier csv (fichier d’entrée). Celui-ci est importé dans le logiciel IMPI avec le fichier RegBL/Géo, qui est livré à l’avance par l’OFS aux fournisseurs de données. Le logiciel valide les données d’entrée (validation) et les enrichis avec les informations du fichier RegBL/Géo. L’enrichissement des données d’entrée avec les données du RegBL/Géo se fait par le biais de l’adresse de l’immeuble. Le fichier de sortie qui en résulte ne contient plus d’adresse et est prêt pour l’envoi à l’OFS.

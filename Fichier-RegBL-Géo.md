@@ -43,6 +43,7 @@ Définition des champs de la table « CenterStreets »:
 <br/>
 
 | Champs                   | Type        | Description                              | Nomenclature                                                                                                  |
+| :---- | :---- | :---- | :---- |
 | Street                 | String(200) | Rue |
 | ZipCode                | Number(4)   | NPA          |
 | Community              | String(200) | Lieu           |

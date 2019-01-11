@@ -23,12 +23,15 @@ La version plus récente peut être téléchargée à l’adresse https://github
 ### Manuellement
 
 Télécharger et décompresser (dézipper) le fichier `impi-win-build.zip`.
+
 Ensuite démarrer le fichier IMPI.exe (éventuellement il faut d’abord débloquer le fichier -->Properties-->Unblock).
 
 ### Setup
 
 Télécharger le fichier `IMPI.Setup.{version}.exe` (éventuellement il faut d’abord débloquer le fichier --> Properties --> Unblock).
+
 Ensuite démarrer le Setup (il est installé sous `{SystemDrive}:\Users\{Utilisateur}\AppData\Local\Programs\impi`).
+
 Après, le logiciel peut être démarré par le menu de démarrage.
 
 ## Version Linux
@@ -36,7 +39,9 @@ Après, le logiciel peut être démarré par le menu de démarrage.
 ### AppImage
 
 Télécharger le fichier `impi-{version}-x86_64.AppImage`.
+
 Le fichier doit être exécutable (`chmod a+x impi-{version}-x86_64.AppImage`).
+
 Ensuite le fichier peut être exécuté.
 
 # Ligne de commande
@@ -74,6 +79,7 @@ Options:
 
 ## result
 Affiche l’aperçu graphique du résultat d’un fichier de sortie.
+
 Si aucun fichier de sortie n’est indiqué, il faut d’abord en choisir un (FileOpenDialog).
 
 ```

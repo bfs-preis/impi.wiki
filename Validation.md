@@ -23,12 +23,12 @@ Le logiciel IMPI valide les données d’entrée du fournisseur. Après le proce
 21. ObjectType = Maison and LandArea ≤ zero, RedFlag: true
 22. ObjectType = Maison and Format of LandArea ≠ Number(6), RedFlag: true
 23. ObjectType = Maison and SingleFamilyHouseType is missing, RedFlag: false
-24. ObjectType = Maison and SingleFamilyHouseType ≠ Freistehend, Doppelhaushälfte, Reiheneckhaus, Reihenmittelhaus, Terrassenhaus, Andere, RedFlag: false
+24. ObjectType = Maison and SingleFamilyHouseType ≠ maison individuelle, maison jumelée, maison mitoyenne d'angle, maison mitoyenne qui ne bénéficie pas d'une situation d'angle, maison en terrasse or autre, RedFlag: false
 25. ObjectType = Appartement and NetLivingArea is missing, RedFlag: true
 26. ObjectType = Appartement and NetLivingArea ≤ zero, RedFlag: true
 27. ObjectType = Appartement and Format of NetLivingArea ≠ Number(4), RedFlag: true
 28. ObjectType = Appartement and CondominiumType is missing, RedFlag: false
-29. ObjectType = Appartement and CondominiumType ≠ Geschosswohnung, Attikawohnung, Gartenwohnung, Loft or Andere, RedFlag: false
+29. ObjectType = Appartement and CondominiumType ≠ appartement, appartement en attique, appartement avec jardin, loft or autre, RedFlag: false
 30. YearOfConstruction is missing, RedFlag: true
 31. YearOfConstruction Format ≠ Number(4), RedFlag: true
 32. NumberOfRooms is missing, RedFlag: false

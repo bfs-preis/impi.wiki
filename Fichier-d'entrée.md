@@ -1,3 +1,27 @@
 Les fournisseurs de données saisissent les informations concernant les transactions immobilières du dernier trimestre dans le fichier d’entrée. Avec la date et le prix de la transaction, les informations concernant les caractéristiques physiques de l’immeuble (variables structurelles) et son utilisation sont aussi saisies. Le fichier d’entrée est en format csv. La configuration standard prévoit le point-virgule comme séparateur et « utf8 » pour l’encodage. La première ligne doit contenir les noms des champs.
 
 Définition des champs :
+
+| Champs                   | Type        | Description                              | Nomenclature                                                                                                  |
+| :--- | :--- | :--- | :--- |
+| TransactionDate        | String (DD.MM.YYYY)        | Date de transaction                         |
+| Price                  | Number(,2)  | Prix final achat                         |
+| Street                 | String(200) | Rue                |
+| StreetNumber           | String(10)  | Numéro de rue     |
+| ZipCode                | Number(4)   | NPA               |
+| Community              | String(200) | Lieu                |
+| ObjectType             | Nomenclature | Type d'objet                                 | 1=maison unifamiliale<br/> 2=appartement                                                                        |
+| SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | 1=Freistehend<br/> 2=Doppelhaushälfte<br/> 3=Reiheneckhaus<br/> 4=Reihenmittelhaus<br/> 5=Terrassenhaus<br/> 6=Andere            |
+| CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | 1=Geschosswohnung<br/> 2=Attikawohnung<br/> 3=Gartenwohnung<br/> 4=Loft<br/> 5=Andere                                        |
+| PrimaryOrSecondary<br/>Home | Nomenklatur | Nutzung: Erst- bzw. Zweitwohnung          | 1=Erstwohnung<br/> 2=Zweitwohnung                                                                                |
+| OwnerOccupiedOr<br/>Rented  | Nomenklatur | Nutzung: selbstgenutzt bzw. vermietet     | 1=selbstgenutzt<br/> 2=vermietet                                                                                 |
+| YearOfConstruction     | Number(4)| Baujahr               | |
+| LandArea               | Number(6)   | Grundstückfläche (bei Einfamilienhäusern) |
+| VolumeOfBuilding       | Number(6)   | Kubatur (bei Einfamilienhäusern)          |
+| NetLivingArea          | Number(6)   | Nettowohnfläche                           |
+| NumberOfRooms          | Number(2,1)   | Anzahl Zimmer                             |
+| NumberOfBathrooms      | Number(2)   | Anzahl Nasszellen                         |
+| NumberOfParkings       | Number(2)   | Anzahl Parkplätze                         |
+| ConstructionQuality    | Nomenklatur | Ausbaustandard                            | 1=schlecht<br/> 2=durchschnittlich<br/> 3=gut<br/> 4=sehr gut                                                            |
+| PropertyCondition      | Nomenklatur | Gebäudezustand                            | 1=schlecht<br/> 2=intakt<br/> 3=saniert<br/> 4=neuwertig                                                                 |
+

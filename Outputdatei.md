@@ -1,4 +1,4 @@
-In der Outputdatei werden die Transaktionsdaten aus der Inputdatei und die Lageinformationen aus der GWR/GEO-Datei vereinigt. Die Verknüpfung von Input- und Anreicherungsdaten geschieht via Objektadresse. In der Outputdatei sind dann aber keine Adressen oder sonstigen Objektidentifikatoren mehr enthalten. Standardmässig wird ein Semikolon als Separator und 'utf8' als Encoding verwendet.
+In der Outputdatei werden die Transaktionsdaten aus der Inputdatei und die Lageinformationen aus der GWR/GEO-Datei vereinigt. Die Anreicherung der Input- mit den GWR/GEO-Daten geschieht via Objektadresse. In der Outputdatei sind dann aber keine Adressen oder sonstigen Objektidentifikatoren mehr enthalten. Standardmässig wird ein Semikolon als Separator und 'utf8' als Encoding verwendet.
 
 Die Definition der Felder:
 			

@@ -4,7 +4,7 @@ La definizione dei campi:
 | Campo                    | Tipo        | Descrizione                              | Nomenclatura                                                                                                  |
 | :--- | :--- | :--- | :--- |
 | TransactionDate        | String (DD.MM.YYYY)        | Data della transazione                      |
-| Price                  | Number(,2)  | Prix final achat                         |
+| Price                  | Number(,2)  | Prezzo di acquisto                        |
 | Street                 | String(200) | Rue                |
 | StreetNumber           | String(10)  | Numéro de rue     |
 | ZipCode                | Number(4)   | NPA               |

@@ -6,10 +6,6 @@ Définition des champs :
 | :--- | :--- | :--- | :--- |
 | TransactionDate        | String (DD.MM.YYYY)        | Date de transaction                         |
 | Price                  | Number(,2)  | Prix final achat                         |
-| Street                 | String(200) | Rue                |
-| StreetNumber           | String(10)  | Numéro de rue     |
-| ZipCode                | Number(4)   | NPA               |
-| Community              | String(200) | Lieu                |
 | ObjectType             | Nomenclature | Type d'objet                                 | 1=maison unifamiliale<br/> 2=appartement                                                                        |
 | SingleFamilyHouseType  | Nomenclature | Type de maison                              | 1=maison individuelle<br/> 2=maison jumelée<br/> 3=maison mitoyenne d'angle<br/> 4=maison mitoyenne qui ne bénéficie pas d'une situation d'angle;<br/> 5=maison en terrasse<br/> 6=autre            |
 | CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |

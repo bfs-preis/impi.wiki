@@ -12,13 +12,13 @@ Définition des champs :
 | Community              | String(200) | Lieu                |
 | ObjectType             | Nomenclature | Type d'objet                                 | 1=maison unifamiliale<br/> 2=appartement                                                                        |
 | SingleFamilyHouseType  | Nomenclature | Type de maison                              | 1=maison individuelle<br/> 2=maison jumelée<br/> 3=maison mitoyenne d'angle<br/> 4=maison mitoyenne qui ne bénéficie pas d'une situation d'angle;<br/> 5=maison en terrasse<br/> 6=autre            |
-| CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |
+| CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement à l'étage<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
 | YearOfConstruction     | Number(4)| Année de construction               | |
-| LandArea               | Number(6)   | Superficie du terrain en m2 selon la norme SIA 416 (pour les maisons) |
+| LandArea               | Number(6)   | Superficie du terrain en m2 (pour les maisons) |
 | VolumeOfBuilding       | Number(6)   | Cubage en m3 selon la norme SIA 416 (pour les maisons)   |
-| NetLivingArea          | Number(6)   | Surface nette habitable                        |
+| NetLivingArea          | Number(6)   | Surface nette habitable selon la norme SIA 416                       |
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
 | NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |

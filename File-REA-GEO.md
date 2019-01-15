@@ -27,8 +27,8 @@ La definizione dei campi nella tabella Buildings:
 | DistanceToHighVoltage PowerLines| Nomenclatura | Distanza dalla prossima linea ad alta tensione (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
 | YearOfConstruction GWR| Nomenclatura |Periodo di costruzione (dal REA. Non viene riportato nel file di output) | 1=fino al 1918;<br/> 2=1919-1945;<br/> 3=1946-1970;<br/> 4=1971-1990;<br/> 5=1991-2005;<br/> 6=2006-2015;<br/> 7=dal 2016 |
 <br/>
-<br/>
 La definizione dei campi nella tabella CenterStreets:
+<br/>
 
 <br/>
 
@@ -40,8 +40,8 @@ La definizione dei campi nella tabella CenterStreets:
 | EGID			 | Number(,0)  | Identificatore federale dell’edificio      |
 
 <br/>
-<br/>
 La definizione dei campi nella tabella CenterCommunities:
+<br/>
 <br/>
 
 | Campo                    | Tipo        | Descrizione                              | Nomenclatura                                                                                                  |

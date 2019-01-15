@@ -9,11 +9,11 @@ La definizione dei campi:
 | StreetNumber           | String(10)  | Indirizzo (numero civico)     |
 | ZipCode                | Number(4)   | Indirizzo (NPA)               |
 | Community              | String(200) | Indirizzo (località)                |
-| ObjectType             | Nomenclature | Tipo di immobile                                 | 1=casa unifamiliare; <br/> 2=appartamento                                                                        |
-| SingleFamilyHouseType  | Nomenclature | Type de maison                              | 1=maison individuelle<br/> 2=maison jumelée<br/> 3=maison mitoyenne d'angle<br/> 4=maison mitoyenne qui ne bénéficie pas d'une situation d'angle;<br/> 5=maison en terrasse<br/> 6=autre            |
-| CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |
-| PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
-| OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
+| ObjectType             | Nomenclatura | Tipo di immobile                                 | 1=casa unifamiliare; <br/> 2=appartamento                                                                        |
+| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare                              | 1=indipendente/isolata; <br/> 2=gemella; <br/> 3=a schiera: d'angolo;<br/> 4=a schiera: centrale;<br/> 5=terrazzata; <br/> 6=altro            |
+| CondominiumType        | Nomenclatura | Tipo di appartamento                     | 1=appartamento ai piani; <br/> 2=attico; <br/> 3=pianterreno (con giardino);<br/> 4=loft; <br/> 5=altro                                        |
+| PrimaryOrSecondary<br/>Home | Nomenclatura | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
+| OwnerOccupiedOr<br/>Rented  | Nomenclatura | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
 | YearOfConstruction     | Number(4)| Année de construction               | |
 | LandArea               | Number(6)   | Superficie du terrain en m2 selon la norme SIA 416 (pour les maisons) |
 | VolumeOfBuilding       | Number(6)   | Cubage en m3 selon la norme SIA 416 (pour les maisons)   |

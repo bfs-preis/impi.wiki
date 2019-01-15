@@ -10,21 +10,21 @@ La definizione dei campi nella tabella Buildings:
 | ZipCode                | Number(4)   | NPA           |
 | Community              | String(200) | Località           |
 | Canton             	 | Nomenclatura | Cantone                         | 1=Zurigo;<br/> 2=Berna;<br/> 3=Lucerna;<br/> 4=Uri;<br/> 5=Svitto;<br/> 6=Obvaldo;<br/> 7=Nidvaldo;<br/> 8=Glarona;<br/> 9=Zugo;<br/> 10=Friborgo;<br/> 11=Soletta;<br/> 12=Basilea città;<br/> 13=Basilea campagna;<br/> 14=Sciaffusa;<br/> 15=Appenzello esterno;<br/> 16=Appenzello interno;<br/> 17=S. Gallo;<br/> 18=Grigioni;<br/> 19=Argovia;<br/> 20=Tutgovia;<br/> 21=Ticino;<br/> 22=Vaud;<br/> 23=Vallese;<br/> 24=Neuchâtel;<br/> 25=Ginevra;<br/> 26=Giura |
-| MajorStatisticalRegion | Nomenclatura | Grande regione               | 1=Regione del Lemano;<br/> 2=Espace Mittelland;<br/> 3=Svizzera nordoccidentale;<br/> 4=Zurigo;<br/> 5=Svizzera orientale;<br/> 6=Svizzera centrale;<br/> 7=Ticino<br/> |
-| CommunityType          | Nomenklatur | Gemeindetyp    | 1=Städtische Gemeinde einer grossen Agglomeration<br/> 2=Städtische Gemeinde einer mittelgrossen Agglomeration<br/> 3=Städtische Gemeinde einer kleinen oder ausserhalb einer Agglomeration<br/> 4=Periurbane Gemeinde hoher Dichte<br/> 5=Periurbane Gemeinde mittlerer Dichte<br/> 6=Periurbane Gemeinde geringer Dichte<br/> 7=Ländliche Zentrumsgemeinde<br/> 8=Ländliche Gemeinde nahe grosser Agglomerationen<br/> 9=Ländliche periphere Gemeinde |
-| SecondAppartement Quota | Boolean     | Zweitwohnungsquote der Gemeinde (über 20%) |  |
-| TaxBurden              | Nomenklatur | Steuerbelastung pro Gemeinde in % | 1=0 bis 5.4%<br/>  2=über 5.4 bis 6.8%<br/> 3=über 6.8% |
-| TravelTimeToCenters    | Nomenklatur | Reisezeit zu Zentren in Minuten | 1=0 bis 11min<br/> 2=über 11 bis 18min<br/> 3=über 18min |
-| PublicTransportQuality | Nomenklatur | ÖV-Güteklasse | 1=Klasse A<br/> 2=Klasse B<br/> 3=Klasse C<br/> 4=Klasse D<br/> 5=Klasse E |
-| NoiseExposure | Nomenklatur | Aggregierte Lärmbelastung (in Dezibel) | 1=0 bis 45db<br/>  2=über 45 bis 52db<br/> 3=über 52db |
-| Slope          | Nomenklatur | Hangneigung | 1=0 bis 4 Grad<br/> 2=über 4 bis 9 Grad<br/> 3=über 9 Grad|
-| Exposure       | Nomenklatur | Exposition (Himmelsrichtungen) | 1=Nord, Nordwest, Ost, Nordost<br/> 2=West, Südwest, Süd, Südost |
-| LakeView       | Nomenklatur | Sichtbare Seefläche (in ha) | 1=0 bis 100ha<br/> 2=über 100 bis 600ha<br/> 3=über 600ha |
-| MountainView   | Nomenklatur | Anzahl sichtbare Berggipfel | 1=0 bis 4 Gipfel<br/> 2=5 bis 13 Gipfel<br/> 3=über 13 Gipfel |
-| DistanceToLakes| Nomenklatur | Distanz zum nächsten See in Meter | 1=0 bis 100m<br/> 2=über 100m |
-| DistanceToRivers| Nomenklatur | Distanz zum nächsten Fluss in Meter | 1=0 bis 100m<br/> 2=über 100m |
-| DistanceToHighVoltage PowerLines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |
-| YearOfConstruction GWR| Nomenklatur |Kategorisiertes Baujahr aus dem GWR. Wird nicht in das Outputfile geschrieben | 1=vor 1919<br/> 2=1919 bis 1945<br/> 3=1946 bis 1970<br/> 4=1971 bis 1990<br/> 5=1991 bis 2005<br/> 6=2006 bis 2015<br/> 7=nach 2015 |
+| MajorStatisticalRegion | Nomenclatura | Grande regione               | 1=Regione del Lemano;<br/> 2=Espace Mittelland;<br/> 3=Svizzera nordoccidentale;<br/> 4=Zurigo;<br/> 5=Svizzera orientale;<br/> 6=Svizzera centrale;<br/> 7=Ticino |
+| CommunityType          | Nomenclatura | Tipo di comune    | 1=Comune urbano di un grande agglomerato;<br/> 2=Comune urbano di un agglomerato medio;<br/> 3=Comune urbano di un piccolo/fuori agglomerato;<br/> 4=Comune periurbano di elevata densità;<br/> 5=Comune periurbano di media densità;<br/> 6=Comune periurbano di bassa densità;<br/> 7=Comune di un centro rurale;<br/> 8=Comune rurale in situazione centrale;<br/> 9=Comune rurale periferico |
+| SecondAppartement Quota | Boolean     | Quota di abitazioni secondarie del comune | Sì= più del 20%; no= fino al 20% |
+| TaxBurden              | Nomenclatura | Carico fiscale nel comune in % | 1=0 fino a 5.4%<br/>  2=oltre 5.4 fino a 6.8%<br/> 3=oltre 6.8% |
+| TravelTimeToCenters    | Nomenclatura | Distanza dai centri in minuti | 1=0 fino a 11min<br/> 2=oltre 11 fino a 18min<br/> 3=oltre 18min |
+| PublicTransportQuality | Nomenclatura | Qualità dei trasporti pubblici | 1=Classe A<br/> 2=Classe B<br/> 3=Classe C<br/> 4=Classe D<br/> 5=Classe E |
+| NoiseExposure | Nomenclatura | Inquinamento fonico aggregato (in Decibel)  | 1=0 fino a 45db<br/>  2=oltre 45 fino a 52db<br/> 3=oltre 52db |
+| Slope          | Nomenclatura | Pendenza del terreno | 1=0 fino a 4 gradi<br/> 2=oltre 4 fino a 9 gradi<br/> 3=oltre 9 gradi|
+| Exposure       | Nomenclatura | Esposizione del terreno (punti cardinali) | 1=Nord, nordovest, est, nordest<br/> 2=Ovest, sudovest, sud, sudest |
+| LakeView       | Nomenclatura | Vista lago (in ha) | 1=0 fino a 100ha<br/> 2=oltre 100 fino a 600ha<br/> 3=oltre 600ha |
+| MountainView   | Nomenclatura | Numero di cime visibili | 1=0 fino a 4 cime<br/> 2=5 fino a 13 cime<br/> 3=oltre 13 cime|
+| DistanceToLakes| Nomenclatura | Distanza dal prossimo lago (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
+| DistanceToRivers| Nomenclatura | Distanza dal prossimo fiume (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
+| DistanceToHighVoltage PowerLines| Nomenclatura | Distanza dalla prossima linea ad alta tensione (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
+| YearOfConstruction GWR| Nomenclatura |Periodo di costruzione (dal REA. Non viene riportato nel file di output) | 1=fino al 1918;<br/> 2=1919-1945;<br/> 3=1946-1970;<br/> 4=1971-1990;<br/> 5=1991-2005;<br/> 6=2006-2015;<br/> 7=dal 2016 |
 
 <br/>
 Définition des champs de la table « CenterStreets »:

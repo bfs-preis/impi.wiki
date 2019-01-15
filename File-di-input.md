@@ -5,7 +5,7 @@ La definizione dei campi:
 | :--- | :--- | :--- | :--- |
 | TransactionDate        | String (DD.MM.YYYY)        | Data della transazione                      |
 | Price                  | Number(,2)  | Prezzo di acquisto                         |
-| Street                 | String(200) | Rue                |
+| Street                 | String(200) | Indirizzo (via)|
 | StreetNumber           | String(10)  | Numéro de rue     |
 | ZipCode                | Number(4)   | NPA               |
 | Community              | String(200) | Lieu                |

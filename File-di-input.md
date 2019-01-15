@@ -6,10 +6,10 @@ La definizione dei campi:
 | TransactionDate        | String (DD.MM.YYYY)        | Data della transazione                      |
 | Price                  | Number(,2)  | Prezzo di acquisto                         |
 | Street                 | String(200) | Indirizzo (via)|
-| StreetNumber           | String(10)  | Numéro de rue     |
-| ZipCode                | Number(4)   | NPA               |
-| Community              | String(200) | Lieu                |
-| ObjectType             | Nomenclature | Type d'objet                                 | 1=maison unifamiliale<br/> 2=appartement                                                                        |
+| StreetNumber           | String(10)  | Indirizzo (numero civico)     |
+| ZipCode                | Number(4)   | Indirizzo (NPA)               |
+| Community              | String(200) | Indirizzo (località)                |
+| ObjectType             | Nomenclature | Tipo di immobile                                 | 1=casa unifamiliare; <br/> 2=appartamento                                                                        |
 | SingleFamilyHouseType  | Nomenclature | Type de maison                              | 1=maison individuelle<br/> 2=maison jumelée<br/> 3=maison mitoyenne d'angle<br/> 4=maison mitoyenne qui ne bénéficie pas d'une situation d'angle;<br/> 5=maison en terrasse<br/> 6=autre            |
 | CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |

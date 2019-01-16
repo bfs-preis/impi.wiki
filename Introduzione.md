@@ -1,6 +1,6 @@
 # Applicazione IMPI
 
-L’applicazione IMPI è stata sviluppata dall'Ufficio federale di statistica (UST) in collaborazione con l'Associazione svizzera dei banchieri (ASB) ed è utilizzata nella rilevazione per l'Indice svizzero dei prezzi immobiliari (IMPI). Consente agli istituti ipotecari che effettuano la segnalazione di fornire dati senza gli indirizzi degli immobili acquistati.
+L’applicazione IMPI è stata sviluppata dall'Ufficio federale di statistica (UST) in collaborazione con l'Associazione svizzera dei banchieri (ASB) ed è utilizzata nella rilevazione per l'Indice svizzero dei prezzi immobiliari (IMPI). Consente agli istituti ipotecari che partecipano alla rilevazione di trasmettere all'UST i dati riguardanti le transazioni immobiliari finanziate senza gli indirizzi degli immobili.
 
 L’applicazione IMPI è un software “stand-alone”. Il suo funzionamento non richiede l'integrazione nel sistema informatico dell’utilizzatore. Il software è disponibile nelle versioni per i sistemi operativi Windows e Linux. Lo strumento è "open source" e il codice sorgente è completamente consultabile. Può essere gestito dal fornitore dei dati stesso o da un organismo esterno (ad es. un terzo incaricato). Il programma può essere attivato tramite un’interfaccia grafica o da linee di comando.
 

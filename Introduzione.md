@@ -51,20 +51,15 @@ IMPI.exe cli {Options}
                                                                            
 Options:                                                                        
   --loglevel, -l         sets the loglevel for file and console ('error','warn', 'info', 'verbose', 'debug', 'silly')[default: "error"]
-
   --help                 Show help                                     [boolean]
-
   --version              Show version number                           [boolean]
-
   --dbfile, --db         the geo db file from BFS            [string] [required]
-
   --inputcsvfile, --csv  the input file                      [string] [required]
-
   --outputdir, --out     the output directory (defaults to current directoy)[string] [default: "."]
-
   --csvencoding, --enc   the encoding used in the input csv file('utf8','ansi','macintosh') [string] [default: "utf8"]
-
   --csvseparator, --sep  the separator char used in the input csv file [string] [default: ";"]
+  --sedexsenderid, --sed the sedex sender id used in the envelope [string] [default: ""]                                               
+  --kfactor, --kf        executes k factor test   [boolean] [default: "false"]      
 ```
 
 ## Result

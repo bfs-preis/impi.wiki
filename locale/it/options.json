@@ -7,7 +7,11 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Introduzione.md",
+      "File-REA-GEO.md",
+      "File-di-input.md",
+      "Validazione.md",
+      "File-di-output.md"
     ]
   },
   "separator": "_",

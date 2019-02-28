@@ -7,7 +7,11 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Introduction.md",
+      "Fichier-RegBL-Géo.md",
+      "Fichier-d'entrée.md",
+      "Validation.md",
+      "Fichier-de-sortie.md"
     ]
   },
   "separator": "_",

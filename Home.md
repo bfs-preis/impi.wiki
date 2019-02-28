@@ -1,5 +1,5 @@
 Wählen Sie die Sprache! // Choisissez la langue!  // Scelga la lingua!
 
--	[Deutsch](Einführung)
--	[Français](Introduction)
--	[Italiano](Introduzione)
+-	[Deutsch](locale/de/Einführung)
+-	[Français](locale/fr/Introduction)
+-	[Italiano](locale/it/Introduzione)

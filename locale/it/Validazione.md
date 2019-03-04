@@ -49,3 +49,5 @@ L’IMPI-Tool convalida i dati di input dei fornitori di dati. Dopo il processo 
 46. PrimaryOrSecondaryHome ≠ abitazione primaria; abitazione secondaria, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false
 48. OwnerOccupiedOrRented ≠ uso proprio; affitto, RedFlag: false
+49. StandardOfVolume is missing, RedFlag: false
+50. StandardOfVolume ≠ GVA, SIA416 or SIA116, RedFlag: false

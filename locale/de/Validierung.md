@@ -49,3 +49,5 @@ Im IMPI-Tool werden die Eingangsdaten der Berichterstatter validiert. Nach dem A
 46. PrimaryOrSecondaryHome ≠ Erstwohnung or Zweitwohnung, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false
 48. OwnerOccupiedOrRented ≠ selbstgenutzt or vermietet, RedFlag: false
+49. StandardOfVolume is missing, RedFlag: false
+50. StandardOfVolume ≠ GVA, SIA416 or SIA116, RedFlag: false

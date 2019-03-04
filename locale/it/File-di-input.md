@@ -18,7 +18,7 @@ La definizione dei campi:
 | YearOfConstruction     | Number(4)| Anno di costruzione                | |
 | LandArea               | Number(6)   | Superficie del fondo (m2, case unifamiliari) |
 | VolumeOfBuilding       | Number(6)   | Volume (m3 secondo norma SIA 416, case unifamiliari)   |
-| StandardOfVolume| Nomenklatur | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
+| StandardOfVolume| Nomenclatura| Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
 | NetLivingArea          | Number(6)   | Superficie abitabile netta (m2 secondo norma SIA 416)                        |
 | NumberOfRooms          | Number(2,1)   | Numero locali                         |
 | NumberOfBathrooms      | Number(2)   | Numero bagni                  |

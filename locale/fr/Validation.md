@@ -48,4 +48,5 @@ Le logiciel IMPI valide les données d’entrée du fournisseur. Après le proce
 46. PrimaryOrSecondaryHome ≠ résidence principale or résidence secondaire, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false
 48. OwnerOccupiedOrRented ≠ logement à usage propre or logement offert en location, RedFlag: false
-
+49. StandardOfVolume is missing, RedFlag: false
+50. StandardOfVolume ≠ GVA, SIA416 or SIA116, RedFlag: false

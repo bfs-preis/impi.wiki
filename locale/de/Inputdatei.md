@@ -20,7 +20,7 @@ Die Definition der Felder:
 | YearOfConstruction     | Number(4)| Baujahr               | |
 | LandArea               | Number(6)   | Grundstückfläche (bei Einfamilienhäusern) |
 | VolumeOfBuilding       | Number(6)   | Kubatur (bei Einfamilienhäusern)          |
-| StandardOfVolume| Nomenklatur | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
+| StandardOfVolume| Nomenklatur | Erfassungsstandard Kubatur| 1=GVA<br/>2=SIA416<br/>3=SIA116 
 | NetLivingArea          | Number(6)   | Nettowohnfläche                           |
 | NumberOfRooms          | Number(2,1)   | Anzahl Zimmer                             |
 | NumberOfBathrooms      | Number(2)   | Anzahl Nasszellen                         |

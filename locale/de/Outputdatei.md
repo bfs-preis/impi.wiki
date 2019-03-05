@@ -15,7 +15,7 @@ Die Definition der Felder:
 | YearOfConstruction     | Nomenklatur | Baujahr               | 1=vor 1919<br/> 2=1919 bis 1945<br/> 3=1946 bis 1970<br/> 4=1971 bis 1990<br/> 5=1991 bis 2005<br/> 6=2006 bis 2015<br/> 7=nach 2015 |
 | LandArea               | Number(6)   | Grundstückfläche (bei Einfamilienhäusern) |
 | VolumeOfBuilding       | Number(6)   | Kubatur (bei Einfamilienhäusern)          |
-| StandardOfVolume| Nomenklatur | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
+| StandardOfVolume| Nomenklatur | Erfassungsstandard Kubatur| 1=GVA<br/>2=SIA416<br/>3=SIA116 
 | NetLivingArea          | Number(6)   | Nettowohnfläche                           |
 | NumberOfRooms          | Number(2,1)   | Anzahl Zimmer                             |
 | NumberOfBathrooms      | Number(2)   | Anzahl Nasszellen                         |

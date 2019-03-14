@@ -12,10 +12,10 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | PrimaryOrSecondary<br/>Home | Nomenclatura | Utilizzo: abitazione primaria o secondaria          | 1=abitazione primaria; <br/> 2=abitazione secondaria                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclatura | Utilizzo: uso proprio o affitto     | 1=uso proprio; <br/> 2=affitto                                                                                  |
 | YearOfConstruction     | Number(4)| Anno di costruzione                | |
-| LandArea               | Number(6)   | Superficie del fondo (m2, case unifamiliari) |
-| VolumeOfBuilding       | Number(6)   | Volume (m3 secondo norma SIA 416, case unifamiliari)   |
+| LandArea               | Number(6)   | Superficie del fondo m2 (case unifamiliari) |
+| VolumeOfBuilding       | Number(6)   | Volume m3 (case unifamiliari)   |
 | StandardOfVolume| Nomenclature | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
-| NetLivingArea          | Number(6)   | Superficie abitabile netta (m2 secondo norma SIA 416)                        |
+| NetLivingArea          | Number(6)   | Superficie abitabile netta m2                       |
 | NumberOfRooms          | Number(2,1)   | Numero locali                         |
 | NumberOfBathrooms      | Number(2)   | Numero bagni                  |
 | NumberOfParkings       | Number(2)   | Numero posteggi          |

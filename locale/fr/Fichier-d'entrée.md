@@ -17,7 +17,7 @@ Définition des champs :
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
 | YearOfConstruction     | Number(4)| Année de construction               | |
 | LandArea               | Number(6)   | Superficie du terrain en m2 (pour les maisons) |
-| VolumeOfBuilding       | Number(6)   | Cubage en m3 selon la norme SIA 416 (pour les maisons)   |
+| VolumeOfBuilding       | Number(6)   | Cubage en m3 (pour les maisons)   |
 | StandardOfVolume| Nomenclature | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
 | NetLivingArea          | Number(6)   | Surface nette habitable selon la norme SIA 416                       |
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |

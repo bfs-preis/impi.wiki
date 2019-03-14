@@ -19,7 +19,7 @@ Définition des champs :
 | LandArea               | Number(6)   | Superficie du terrain en m2 (pour les maisons) |
 | VolumeOfBuilding       | Number(6)   | Cubage en m3 (pour les maisons)   |
 | StandardOfVolume| Nomenclature | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
-| NetLivingArea          | Number(6)   | Surface nette habitable selon la norme SIA 416                       |
+| NetLivingArea          | Number(6)   | Surface nette habitable |
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
 | NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |

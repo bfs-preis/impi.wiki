@@ -18,7 +18,7 @@ La definizione dei campi:
 | YearOfConstruction     | Number(4)| Anno di costruzione                | |
 | LandArea               | Number(6)   | Superficie del fondo m2 (case unifamiliari) |
 | VolumeOfBuilding       | Number(6)   | Volume m3 (case unifamiliari)   |
-| StandardOfVolume| Nomenclatura| Typo di captazione volume| 1=GVA<br/>2=SIA416<br/>3=SIA116 
+| StandardOfVolume| Nomenclatura| Tipo di captazione volume| 1=GVA<br/>2=SIA416<br/>3=SIA116 
 | NetLivingArea          | Number(6)   | Superficie abitabile netta m2                        |
 | NumberOfRooms          | Number(2,1)   | Numero locali                         |
 | NumberOfBathrooms      | Number(2)   | Numero bagni                  |

@@ -12,8 +12,8 @@ Définition des champs :
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
 | YearOfConstruction     | Nomenclature| Année de construction               | 1=avant 1919<br/> 2=1919 à 1945<br/> 3=1946 à 1970<br/> 4=1971 à 1990<br/> 5=1991 à 2005<br/> 6=2006 à 2015<br/> 7=après 2015|
-| LandArea               | Number(6)   | Superficie du terrain en m2 selon la norme SIA 416 (pour les maisons) |
-| VolumeOfBuilding       | Number(6)   | Cubage en m3 selon la norme SIA 416 (pour les maisons)   |
+| LandArea               | Number(6)   | Superficie du terrain en m2 (pour les maisons) |
+| VolumeOfBuilding       | Number(6)   | Cubage en m3 (pour les maisons)   |
 | StandardOfVolume| Nomenclature | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
 | NetLivingArea          | Number(6)   | Surface nette habitable                        |
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |

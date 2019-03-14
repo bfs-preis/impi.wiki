@@ -14,7 +14,7 @@ Définition des champs :
 | YearOfConstruction     | Nomenclature| Année de construction               | 1=avant 1919<br/> 2=1919 à 1945<br/> 3=1946 à 1970<br/> 4=1971 à 1990<br/> 5=1991 à 2005<br/> 6=2006 à 2015<br/> 7=après 2015|
 | LandArea               | Number(6)   | Superficie du terrain en m2 (pour les maisons) |
 | VolumeOfBuilding       | Number(6)   | Cubage en m3 (pour les maisons)   |
-| StandardOfVolume| Nomenclature | Volumentstandard| 1=GVA<br/>2=SIA416<br/>3=SIA116 
+| StandardOfVolume| Nomenclature | Type de saisie cubage| 1=GVA<br/>2=SIA416<br/>3=SIA116 
 | NetLivingArea          | Number(6)   | Surface nette habitable                        |
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |

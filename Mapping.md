@@ -5,20 +5,22 @@ Im untenstehenden Beispiel wird das Feld "CondominiumType" gemappt.
 Falls in der Input Datei im Feld "CondominiumType" die Werte "Geschosswohnung","Attikawohnung", usw.. stehen werden diese auf die entsprechende Nomenklatur Werte geändert.
 
 zbsp:
-`{`
-    `"Mappings": {`
-        `"CondominiumType": {`
-            `"Geschosswohnung": "1",`
-            `"Attikawohnung": "2",`
-            `"Gartenwohnung": "3",`
-            `"Loft": "4",`
-            `"Andere": "5"`
-        `},`
-        `"SingleFamilyHouseType":{`
+```
+{
+    "Mappings": {
+        "CondominiumType": {
+            "Geschosswohnung": "1",
+            "Attikawohnung": "2",
+            "Gartenwohnung": "3",
+            "Loft": "4",
+            "Andere": "5"
+        },
+        "SingleFamilyHouseType":{
             
-        `}`
-    `},`
-    `"Scales":{`
-        `"PropertyCondition": "1-5"`
-    `}`
-`}`
+        }
+    },
+    "Scales":{
+        "PropertyCondition": "1-5"
+    }
+}
+```

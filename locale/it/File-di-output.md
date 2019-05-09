@@ -36,7 +36,7 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | DistanceToLakes| Nomenclatura | Distanza dal prossimo lago (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
 | DistanceToRivers| Nomenclatura | Distanza dal prossimo fiume (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
 | DistanceToHighVoltage PowerLines| Nomenclatura | Distanza dalla prossima linea ad alta tensione (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
-|Fehlertyp Validierung| Testo     | Codice di validazione dei dati della transazione immobiliare| |
+|ValidationFlags| Testo     | Codice di validazione dei dati della transazione immobiliare| |
 | MatchingType | Nomenclatura | Tipo di accoppiamento degli indirizzi  | 0=collegamento esatto; <br/>1=collegamento al centro della via; <br/>2=collegamento NPA; <br/>3 e 4=collegamento non riuscito|
 
 

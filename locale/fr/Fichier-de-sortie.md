@@ -36,7 +36,7 @@ Définition des champs :
 | DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
 | DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
 | DistanceToHighVoltage<br/>PowerLines| Nomenclature | Distance jusqu'à la ligne à haute tension la plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
-|Type de faute validation| Texte     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
+|ValidationFlags| Texte     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
 | MatchingType | Nomenclature |   | 0=Matching précis<br/> 1=Matching au milieu de la rue<br/> 2=Matching au centre du NPA<br/> 3 und 4=Matching pas possible|
 
 

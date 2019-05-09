@@ -37,7 +37,7 @@ Die Definition der Felder:
 | DistanceToLakes| Nomenklatur | Distanz zum nächsten See in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToRivers| Nomenklatur | Distanz zum nächsten Fluss in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToHighVoltage<br/>PowerLines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |
-|Fehlertyp Validierung| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
+|ValidationFlags| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
 | MatchingType | Nomenklatur |   | 0=objektgenaues Matching<br/> 1=Matching Strassenmitte<br/> 2=Matching PLZ<br/> 3 und 4=kein Matching möglich|
 
 

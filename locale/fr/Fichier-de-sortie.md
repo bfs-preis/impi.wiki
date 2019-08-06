@@ -31,7 +31,7 @@ Définition des champs :
 | NoiseExposure | Nomenclature | Exposition au bruit (en décibels) | 1=0 jusqu'à 45db<br/>  2=plus que 45 jusqu'à 52db<br/> 3=plus que 52db |
 | Slope          | Nomenclature | Déclivité du terrain | 1=0 jusqu'à 4 degrés<br/> 2=plus que 4 jusqu'à 9 degrés<br/> 3=plus que 9 degrés|
 | Exposure       | Nomenclature | Exposition du terrain (selon les points cardinaux) | 1=nord, nord-ouest, est, nord-est<br/> 2=ouest, sud-ouest, sud, sud-est |
-| LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0 jusqu'à 100ha<br/> 2=plus que 100 jusqu'à 600ha<br/> 3=plus que 600ha |
+| LakeView       | Nomenclature | Surface visible des lacs (en hectares) | 1=0ha<br/> 2=plus que 0 jusqu'à 100ha<br/> 3=plus que 100ha |
 | MountainView   | Nomenclature | Nombre de sommets visibles | 1=0 jusqu'à 4 sommets<br/> 2=5 jusqu'à 13 sommets<br/> 3=plus que 13 sommets |
 | DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
 | DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |

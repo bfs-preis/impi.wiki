@@ -31,7 +31,7 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | NoiseExposure | Nomenclatura | Inquinamento fonico aggregato (in Decibel)  | 1=0 fino a 45db<br/>  2=oltre 45 fino a 52db<br/> 3=oltre 52db |
 | Slope          | Nomenclatura | Pendenza del terreno | 1=0 fino a 4 gradi<br/> 2=oltre 4 fino a 9 gradi<br/> 3=oltre 9 gradi|
 | Exposure       | Nomenclatura | Esposizione del terreno (punti cardinali) | 1=Nord, nordovest, est, nordest<br/> 2=Ovest, sudovest, sud, sudest |
-| LakeView       | Nomenclatura | Vista lago (in ha) | 1=0 fino a 100ha<br/> 2=oltre 100 fino a 600ha<br/> 3=oltre 600ha |
+| LakeView       | Nomenclatura | Vista lago (in ha) | 1=0ha<br/> 2=oltre 0 fino a 100ha<br/> 3=oltre 100ha |
 | MountainView   | Nomenclatura | Numero di cime visibili | 1=0 fino a 4 cime<br/> 2=5 fino a 13 cime<br/> 3=oltre 13 cime|
 | DistanceToLakes| Nomenclatura | Distanza dal prossimo lago (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
 | DistanceToRivers| Nomenclatura | Distanza dal prossimo fiume (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |

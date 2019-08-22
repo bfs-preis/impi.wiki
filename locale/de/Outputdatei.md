@@ -8,8 +8,8 @@ Die Definition der Felder:
 | TransactionDate        | String (DD.MM.YYYY)        | Transaktionsdatum                         |
 | Price                  | Number(,2)  | Finaler Kaufpreis                         |
 | ObjectType             | Nomenklatur | Objektart                                 | 1=Einfamilienhaus<br/> 2=Eigentumswohnung                                                                        |
-| SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | 1=Freistehend<br/> 2=Doppelhaushälfte<br/> 3=Reiheneckhaus<br/> 4=Reihenmittelhaus<br/> 5=Terrassenhaus<br/> 6=Andere            |
-| CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | 1=Geschosswohnung<br/> 2=Attikawohnung<br/> 3=Gartenwohnung<br/> 4=Loft<br/> 5=Andere                                        |
+| SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | Berichterstatter-spezifisch            |
+| CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | Berichterstatter-spezifisch                                        |
 | PrimaryOrSecondary<br/>Home | Nomenklatur | Erst- bzw. Zweitwohnung          | 1=Erstwohnung<br/> 2=Zweitwohnung                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenklatur | selbstgenutzt bzw. vermietet     | 1=selbstgenutzt<br/> 2=vermietet                                                                                 |
 | YearOfConstruction     | Nomenklatur | Baujahr               | 1=vor 1919<br/> 2=1919 bis 1945<br/> 3=1946 bis 1970<br/> 4=1971 bis 1990<br/> 5=1991 bis 2005<br/> 6=2006 bis 2015<br/> 7=nach 2015 |

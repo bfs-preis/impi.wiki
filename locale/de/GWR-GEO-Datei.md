@@ -12,6 +12,7 @@ Die Definition der Felder in der Tabelle Buildings:
 | EGID			 | Number(,0)  | Eidgenössischer Gebäudeidentifikator      |
 | Street                 | String(200) | Strasse |
 | StreetNumber           | String(10)  | Strassennummer|
+| DesignationOfBuilding  | String(200) | Gebäudebezeichnung|
 | ZipCode                | Number(4)   | PLZ           |
 | Community              | String(200) | Ort           |
 | Canton             	 | Nomenklatur | Kanton                         | 1=Zürich<br/> 2=Bern<br/> 3=Luzern<br/> 4=Uri<br/> 5=Schwyz<br/> 6=Obwalden<br/> 7=Nidwalden<br/> 8=Glarus<br/> 9=Zug<br/> 10=Fribourg<br/> 11=Solothurn<br/> 12=Basel-Stadt<br/> 13=Basel-Landschaft<br/> 14=Schaffhausen<br/> 15=Appenzell Ausserrhoden<br/> 16=Appenzell Innerrhoden<br/> 17=St. Gallen<br/> 18=Graubünden<br/> 19=Aargau<br/> 20=Thurgau<br/> 21=Ticino<br/> 22=Vaud<br/> 23=Valais<br/> 24=Neuchâtel<br/> 25=Genève<br/> 26=Jura |

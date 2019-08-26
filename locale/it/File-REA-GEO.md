@@ -10,7 +10,6 @@ La definizione dei campi nella tabella Buildings:
 | EGID			 | Number(,0)  | Identificatore federale dell’edificio      |
 | Street                 | String(200) | Via |
 | StreetNumber           | String(10)  | Numero civico|
-| DesignationOfBuilding  | String(200) | Denominazione dell'edificio|
 | ZipCode                | Number(4)   | NPA           |
 | Community              | String(200) | Località           |
 | Canton             	 | Nomenclatura | Cantone                         | 1=Zurigo;<br/> 2=Berna;<br/> 3=Lucerna;<br/> 4=Uri;<br/> 5=Svitto;<br/> 6=Obvaldo;<br/> 7=Nidvaldo;<br/> 8=Glarona;<br/> 9=Zugo;<br/> 10=Friborgo;<br/> 11=Soletta;<br/> 12=Basilea città;<br/> 13=Basilea campagna;<br/> 14=Sciaffusa;<br/> 15=Appenzello esterno;<br/> 16=Appenzello interno;<br/> 17=S. Gallo;<br/> 18=Grigioni;<br/> 19=Argovia;<br/> 20=Tutgovia;<br/> 21=Ticino;<br/> 22=Vaud;<br/> 23=Vallese;<br/> 24=Neuchâtel;<br/> 25=Ginevra;<br/> 26=Giura |

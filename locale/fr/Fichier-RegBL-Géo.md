@@ -11,7 +11,6 @@ Définition des champs de la table « Buildings » :
 | EGID			 | Number(,0)  | Identificateur fédéral de bâtiment      |
 | Street                 | String(200) | Rue |
 | StreetNumber           | String(10)  | Numéro de maison|
-| DesignationOfBuilding  | String(200) | Dénomination du bâtiment|
 | ZipCode                | Number(4)   | NAP           |
 | Community              | String(200) | Lieu           |
 | Canton             	 |  Nomenclature | Canton                         | 1=Zurich;<br/> 2=Berne;<br/> 3=Lucerne;<br/> 4=Uri;<br/> 5=Schwyz;<br/> 6=Obwald;<br/> 7=Nidwald;<br/> 8=Glaris;<br/> 9=Zoug;<br/> 10=Fribourg;<br/> 11=Soleure;<br/> 12=Bâle-Ville;<br/> 13=Bâle-Campagne;<br/> 14=Schaffhouse;<br/> 15=Appenzell Rh.-Ext.;<br/> 16=Appenzell Rh.-Int.;<br/> 17=Saint-Gall;<br/> 18=Grisons;<br/> 19=Argovie;<br/> 20=Thurgovie;<br/> 21=Tessin;<br/> 22=Vaud;<br/> 23=Valais;<br/> 24=Neuchâtel;<br/> 25=Genève;<br/> 26=Jura |

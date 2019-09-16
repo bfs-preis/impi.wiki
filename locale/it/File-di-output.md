@@ -7,8 +7,8 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | TransactionDate        | String (DD.MM.YYYY)        | Data della transazione                      |
 | Price                  | Number(,2)  | Prezzo di acquisto                         |
 | ObjectType             | Nomenclatura | Tipo di immobile                                 | 1=casa unifamiliare; <br/> 2=appartamento                                                                        |
-| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare                              | Specifica al fornitore dei dati            |
-| CondominiumType        | Nomenclatura | Tipo di appartamento                     | Specifica al fornitore dei dati                                        |
+| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare                              | Categorie specifiche all’istituto di credito |
+| CondominiumType        | Nomenclatura | Tipo di appartamento                     | Categorie specifiche all’istituto di credito|
 | PrimaryOrSecondary<br/>Home | Nomenclatura | Utilizzo: abitazione primaria o secondaria          | 1=abitazione primaria; <br/> 2=abitazione secondaria                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclatura | Utilizzo: uso proprio o affitto     | 1=uso proprio; <br/> 2=affitto                                                                                  |
 | YearOfConstruction     | Number(4)| Anno di costruzione                | |
@@ -19,8 +19,8 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | NumberOfRooms          | Number(2,1)   | Numero locali                         |
 | NumberOfBathrooms      | Number(2)   | Numero bagni                  |
 | NumberOfParkings       | Number(2)   | Numero posteggi          |
-| ConstructionQuality    | Nomenclatura | Standard costruttivo                | Specifica al fornitore dei dati                                                            |
-| PropertyCondition      | Nomenclatura | Stato dell'immobile                            | Specifica al fornitore dei dati                                                                 |
+| ConstructionQuality    | Nomenclatura | Standard costruttivo                | Categorie specifiche all’istituto di credito |
+| PropertyCondition      | Nomenclatura | Stato dell'immobile                            | Categorie specifiche all’istituto di credito |
 | Canton             	 | Nomenclatura | Cantone                         | 1=Zurigo;<br/> 2=Berna;<br/> 3=Lucerna;<br/> 4=Uri;<br/> 5=Svitto;<br/> 6=Obvaldo;<br/> 7=Nidvaldo;<br/> 8=Glarona;<br/> 9=Zugo;<br/> 10=Friborgo;<br/> 11=Soletta;<br/> 12=Basilea città;<br/> 13=Basilea campagna;<br/> 14=Sciaffusa;<br/> 15=Appenzello esterno;<br/> 16=Appenzello interno;<br/> 17=S. Gallo;<br/> 18=Grigioni;<br/> 19=Argovia;<br/> 20=Tutgovia;<br/> 21=Ticino;<br/> 22=Vaud;<br/> 23=Vallese;<br/> 24=Neuchâtel;<br/> 25=Ginevra;<br/> 26=Giura |
 | MajorStatisticalRegion | Nomenclatura | Grande regione               | 1=Regione del Lemano;<br/> 2=Espace Mittelland;<br/> 3=Svizzera nordoccidentale;<br/> 4=Zurigo;<br/> 5=Svizzera orientale;<br/> 6=Svizzera centrale;<br/> 7=Ticino |
 | CommunityType          | Nomenclatura | Tipo di comune    | 1=Comune urbano di un grande agglomerato;<br/> 2=Comune urbano di un agglomerato medio;<br/> 3=Comune urbano di un piccolo/fuori agglomerato;<br/> 4=Comune periurbano di elevata densità;<br/> 5=Comune periurbano di media densità;<br/> 6=Comune periurbano di bassa densità;<br/> 7=Comune di un centro rurale;<br/> 8=Comune rurale in situazione centrale;<br/> 9=Comune rurale periferico |
@@ -36,9 +36,11 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | DistanceToLakes| Nomenclatura | Distanza dal prossimo lago (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
 | DistanceToRivers| Nomenclatura | Distanza dal prossimo fiume (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
 | DistanceToHighVoltage PowerLines| Nomenclatura | Distanza dalla prossima linea ad alta tensione (in metri) | 1=0 fino a 100m<br/> 2=oltre 100m |
-|ValidationFlags| Testo     | Codice di validazione dei dati della transazione immobiliare| |
+|ValidationFlags*| Testo     | Codice di validazione dei dati della transazione immobiliare| |
 | MatchingType | Nomenclatura | Tipo di accoppiamento degli indirizzi  | 0=collegamento esatto; <br/>1=collegamento al centro della via; <br/>2=collegamento NPA; <br/>3 e 4=collegamento non riuscito|
 
+*Il campo «ValidationFlag» indica quali regole di validazione sono state violate per una definita transazione. Il codice di validazione è uguale alla somma delle ennesime potenze di 2, dove n rappresenta il numero corrispondente alla regola violata (https://github.com/bfs-preis/impi/wiki/Validazione). La formula del codice di validazione per un’ipotetica transazione che viola, per esempio, le regole 1, 5 e 33 risulta così: 21 + 25 + 233 = 8589934626.
 
+Oltre al file di output, l’applicazione IMPI produce un logfile. Vi sono contenute informazioni sulla qualità dell’accoppiamento degli indirizzi (MatchingType) e sulla validazione dei dati di input. A queste vengono aggiunte le nomenclature descritte nel file di configurazione. 
  
 

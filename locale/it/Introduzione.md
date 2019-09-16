@@ -11,10 +11,10 @@ L'ultima versione del software può essere scaricata da <https://github.com/bfs-
 
 | File                           | Tipo           |
 | ------------------------------ | -------------- |
-| impi-{version}-x86.AppImage | Linux AppImage 32bit|
-| impi-{version}-x86_64.AppImage | Linux AppImage 64bit|
 | impi-win-build.zip             | Windows Build  |
-| IMPI.Setup.{version}.exe       | Windows Setup  |
+| IMPI.Setup.{version}.exe | Windows Setup|
+| impi-{version}-x86_64.AppImage | Linux AppImage 64bit|
+| impi-cli-{version}-.tar.gz     | Linux Commandline |
 
 ## Versione per Windows
 
@@ -34,16 +34,16 @@ Scaricare il file `impi-{version}-x86_64.AppImage`.
 Il file deve essere reso eseguibile. (`chmod a+x impi-{versione}-x86_64.AppImage`)
 Il file può quindi essere eseguito.
 
-# Command line
+### Command line
 
-## Help
+#### help
 Visualizza la guida sulle Command line. 
 
 ```
 IMPI.exe --help
 ```
 
-## Cli
+#### cli
 Avvia l'IMPI-Tool in modalità Command line. I parametri richiesti devono essere attribuiti.
 
 ```
@@ -62,7 +62,7 @@ Options:
   --kfactor, --kf        executes k factor test   [boolean] [default: "false"]      
 ```
 
-## Result
+#### result
 Visualizza graficamente il risultato per un file di output.
 Se non è specificato nessun file di output, bisogna prima selezionarne uno (FileOpenDialog).
 

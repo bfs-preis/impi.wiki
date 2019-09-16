@@ -12,7 +12,7 @@ Définition des champs :
 | Community              | String(200) | Lieu                |
 | ObjectType             | Nomenclature | Type d'objet   | 1=maison unifamiliale<br/> 2=appartement                                                                        |
 | SingleFamilyHouseType  | Nomenclature | Type de maison | Catégories spécifiques à l’institut de crédit|
-| CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement à l'étage<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |
+| CondominiumType        | Nomenclature | Type d'appartement | Catégories spécifiques à l’institut de crédit|
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
 | YearOfConstruction     | Number(4)| Année de construction               | |
@@ -23,6 +23,6 @@ Définition des champs :
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
 | NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |
-| ConstructionQuality    | Nomenclature | Qualité de la construction                | 1=faible<br/> 2=moyenne<br/> 3=bonne<br/> 4= très bonne                                                            |
-| PropertyCondition      | Nomenclature | Etat du bâtiment                            | 1=mauvais<br/> 2=non-rénové<br/> 3=rénové<br/> 4=comme neuf                                                                 |
+| ConstructionQuality    | Nomenclature | Qualité de la construction | Catégories spécifiques à l’institut de crédit |
+| PropertyCondition      | Nomenclature | Etat du bâtiment | Catégories spécifiques à l’institut de crédit|
 

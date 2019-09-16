@@ -39,16 +39,16 @@ Die Datei muss ausführbar gemacht werden. (`chmod a+x impi-{version}-x86_64.App
 
 Danach kann die Datei ausgeführt werden.
 
-# Kommandozeile
+## Kommandozeile
 
-## help
+### help
 Zeigt die Kommandozeilen Hilfe an.
 
 ```
 IMPI.exe --help
 ```
 
-## cli
+### cli
 Startet IMPI im Kommandlinemode. Dazu müssen die benötigten Argumente übergeben werden.
 ```
 IMPI.exe cli {Options}                                                       
@@ -66,7 +66,7 @@ Options:
   --kfactor, --kf        executes k factor test   [boolean] [default: "false"]                                              
 ```
 
-## result
+### result
 
 Zeigt die graphische Resultatübersicht einer Outputdatei an.
 Wenn keine Outputdatei angegeben wird, muss zuerst eine ausgewählt werden (FileOpenDialog).

@@ -23,12 +23,12 @@ Le logiciel IMPI valide les données d’entrée du fournisseur. Après le proce
 21. ObjectType = Maison and LandArea ≤ zero, RedFlag: true
 22. ObjectType = Maison and Format of LandArea ≠ Number(6), RedFlag: true
 23. ObjectType = Maison and SingleFamilyHouseType is missing, RedFlag: false
-24. ObjectType = Maison and SingleFamilyHouseType ≠ maison individuelle, maison jumelée, maison mitoyenne d'angle, maison mitoyenne qui ne bénéficie pas d'une situation d'angle, maison en terrasse or autre, RedFlag: false
+24. ObjectType = Maison and SingleFamilyHouseType ≠ maison individuelle, maison jumelée, maison mitoyenne d'angle, maison mitoyenne qui ne bénéficie pas d'une situation d'angle, maison en terrasse or autre, RedFlag: false -> Règle désactivée
 25. ObjectType = Appartement and NetLivingArea is missing, RedFlag: true
 26. ObjectType = Appartement and NetLivingArea ≤ zero, RedFlag: true
 27. ObjectType = Appartement and Format of NetLivingArea ≠ Number(4), RedFlag: true
 28. ObjectType = Appartement and CondominiumType is missing, RedFlag: false
-29. ObjectType = Appartement and CondominiumType ≠ appartement, appartement en attique, appartement avec jardin, loft or autre, RedFlag: false
+29. ObjectType = Appartement and CondominiumType ≠ appartement, appartement en attique, appartement avec jardin, loft or autre, RedFlag: false -> Règle désactivée
 30. YearOfConstruction is missing, RedFlag: true
 31. YearOfConstruction Format ≠ Number(4), RedFlag: true
 32. NumberOfRooms is missing, RedFlag: false
@@ -41,9 +41,9 @@ Le logiciel IMPI valide les données d’entrée du fournisseur. Après le proce
 39. NumberOfParkings < zero, RedFlag: false
 40. NumberOfParkings Format ≠ Number(2), RedFlag: false
 41. ConstructionQuality is missing, RedFlag: false
-42. ConstructionQuality ≠ faible, moyenne, bonne or très bonne, RedFlag: false
+42. ConstructionQuality ≠ faible, moyenne, bonne or très bonne, RedFlag: false -> Règle désactivée
 43. PropertyCondition is missing, RedFlag: false
-44. PropertyCondition ≠ mauvais, non-rénové, renové or comme neuf, RedFlag: false
+44. PropertyCondition ≠ mauvais, non-rénové, renové or comme neuf, RedFlag: false -> Règle désactivée
 45. PrimaryOrSecondaryHome is missing, RedFlag: false
 46. PrimaryOrSecondaryHome ≠ résidence principale or résidence secondaire, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false

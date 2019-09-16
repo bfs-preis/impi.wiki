@@ -24,12 +24,12 @@ L’IMPI-Tool convalida i dati di input dei fornitori di dati. Dopo il processo 
 21. ObjectType = Casa unifamiliare and LandArea ≤ zero, RedFlag: true
 22. ObjectType = Casa unifamiliare and Format of LandArea ≠ Number(6), RedFlag: true
 23. ObjectType = Casa unifamiliare and SingleFamilyHouseType is missing, RedFlag: false
-24. ObjectType = Casa unifamiliare and SingleFamilyHouseType ≠ indipendente; gemella; a schiera: d'angolo; a schiera: centrale; terrazzata; altro, RedFlag: false
+24. ObjectType = Casa unifamiliare and SingleFamilyHouseType ≠ indipendente; gemella; a schiera: d'angolo; a schiera: centrale; terrazzata; altro, RedFlag: false -> Regola disattivata 
 25. ObjectType = Appartemento and NetLivingArea is missing, RedFlag: true
 26. ObjectType = Appartemento and NetLivingArea ≤ zero, RedFlag: true
 27. ObjectType = Appartemento and Format of NetLivingArea ≠ Number(4), RedFlag: true
 28. ObjectType = Appartemento and CondominiumType is missing, RedFlag: false
-29. ObjectType = Appartemento and CondominiumType ≠ appartamento ai piani; attico; pianterreno (con giardino); loft; altro, RedFlag: false
+29. ObjectType = Appartemento and CondominiumType ≠ appartamento ai piani; attico; pianterreno (con giardino); loft; altro, RedFlag: false -> Regola disattivata
 30. YearOfConstruction is missing, RedFlag: true
 31. YearOfConstruction Format ≠ Number(4), RedFlag: true
 32. NumberOfRooms is missing, RedFlag: false
@@ -42,9 +42,9 @@ L’IMPI-Tool convalida i dati di input dei fornitori di dati. Dopo il processo 
 39. NumberOfParkings < zero, RedFlag: false
 40. NumberOfParkings Format ≠ Number(2), RedFlag: false
 41. ConstructionQuality is missing, RedFlag: false
-42. ConstructionQuality ≠ pessimo; medio; buono; ottimo, RedFlag: false
+42. ConstructionQuality ≠ pessimo; medio; buono; ottimo, RedFlag: false -> Regola disattivata
 43. PropertyCondition is missing, RedFlag: false
-44. PropertyCondition ≠ pessimo; integro; risanato; come nuovo, nuovo, RedFlag: false
+44. PropertyCondition ≠ pessimo; integro; risanato; come nuovo, nuovo, RedFlag: false -> Regola disattivata
 45. PrimaryOrSecondaryHome is missing, RedFlag: false
 46. PrimaryOrSecondaryHome ≠ abitazione primaria; abitazione secondaria, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false

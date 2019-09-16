@@ -7,8 +7,8 @@ Définition des champs :
 | TransactionDate        | String (DD.MM.YYYY)        | Date de transaction                         |
 | Price                  | Number(,2)  | Prix final achat                         |
 | ObjectType             | Nomenclature | Type d'objet                                 | 1=maison unifamiliale<br/> 2=appartement                                                                        |
-| SingleFamilyHouseType  | Nomenclature | Type de maison                              | Catégories spécifiques à l’institut de crédit|
-| CondominiumType        | Nomenclature | Type d'appartement                     | Catégories spécifiques à l’institut de crédit|
+| SingleFamilyHouseType  | Nomenclature | Type de maison                              | Catégories spécifiques à l’institut de crédit (voir [Fichier de configuration](Fichier-de-configuration))|
+| CondominiumType        | Nomenclature | Type d'appartement                     | Catégories spécifiques à l’institut de crédit (voir [Fichier de configuration](Fichier-de-configuration))|
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
 | YearOfConstruction     | Nomenclature| Année de construction               | 1=avant 1919<br/> 2=1919 à 1945<br/> 3=1946 à 1970<br/> 4=1971 à 1990<br/> 5=1991 à 2005<br/> 6=2006 à 2015<br/> 7=après 2015|
@@ -19,8 +19,8 @@ Définition des champs :
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
 | NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |
-| ConstructionQuality    | Nomenclature | Qualité de la construction                | Catégories spécifiques à l’institut de crédit|
-| PropertyCondition      | Nomenclature | Etat du bâtiment                            | Catégories spécifiques à l’institut de crédit |
+| ConstructionQuality    | Nomenclature | Qualité de la construction                | Catégories spécifiques à l’institut de crédit (voir [Fichier de configuration](Fichier-de-configuration))|
+| PropertyCondition      | Nomenclature | Etat du bâtiment                            | Catégories spécifiques à l’institut de crédit (voir [Fichier de configuration](Fichier-de-configuration))|
 | Canton             	 |  Nomenclature | Canton                         | 1=Zürich<br/> 2=Bern<br/> 3=Luzern<br/> 4=Uri<br/> 5=Schwyz<br/> 6=Obwalden<br/> 7=Nidwalden<br/> 8=Glarus<br/> 9=Zug<br/> 10=Fribourg<br/> 11=Solothurn<br/> 12=Basel-Stadt<br/> 13=Basel-Landschaft<br/> 14=Schaffhausen<br/> 15=Appenzell Ausserrhoden<br/> 16=Appenzell Innerrhoden<br/> 17=St. Gallen<br/> 18=Graubünden<br/> 19=Aargau<br/> 20=Thurgau<br/> 21=Ticino<br/> 22=Vaud<br/> 23=Valais<br/> 24=Neuchâtel<br/> 25=Genève<br/> 26=Jura |
 | MajorStatisticalRegion | Nomenclature | Grande région               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Suisse du Nord-Oues<br/> 4=Zürich<br/> 5=Suisse orientale<br/> 6=Suisse centrale<br/> 7=Ticino |
 | CommunityType          | Nomenclature | Type de commune    | 1=Commune urbaine d'une grande agglomération<br/> 2=Commune urbaine d'une agglomération moyenne<br/> 3=Commune urbaine d'une petite ou hors agglomération<br/> 4=Commune périurbaine de forte densité<br/> 5=Commune périurbaine de moyenne densité<br/> 6=Commune périurbaine de faible densité<br/> 7=Commune d'un centre rural<br/> 8=Commune rurale en situation centrale<br/> 9=Commune rurale périphérique |

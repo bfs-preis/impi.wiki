@@ -39,8 +39,7 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 |ValidationFlags*| Testo     | Codice di validazione dei dati della transazione immobiliare| |
 | MatchingType | Nomenclatura | Tipo di accoppiamento degli indirizzi  | 0=collegamento esatto; <br/>1=collegamento al centro della via; <br/>2=collegamento NPA; <br/>3 e 4=collegamento non riuscito|
 
-*Il campo «ValidationFlag» indica quali regole di validazione sono state violate per una definita transazione. Il codice di validazione è uguale alla somma delle ennesime potenze di 2, dove n rappresenta il numero corrispondente alla regola violata ([Validazione](Validazione)). La formula del codice di validazione per un’ipotetica transazione che viola, per esempio, le regole 1, 5 e 33 risulta così: 2<sup>1</sup> + 2<sup>5</sup> + 2<sup>33</sup> = 8589934626.
-
+*Il campo «ValidationFlags» indica quali regole di validazione sono state violate per una definita transazione. Il codice di validazione è uguale alla somma delle ennesime potenze di 2, dove n rappresenta il numero corrispondente alla regola violata ([Validazione](Validazione)). La formula del codice di validazione per un’ipotetica transazione che viola, per esempio, le regole 1, 5 e 33 risulta così: 2<sup>1</sup> + 2<sup>5</sup> + 2<sup>33</sup> = 8589934626.
 
 Oltre al file di output, l’applicazione IMPI produce un logfile. Vi sono contenute informazioni sulla qualità dell’accoppiamento degli indirizzi (MatchingType) e sulla validazione dei dati di input. A queste vengono aggiunte le nomenclature descritte nel file di configurazione. 
 

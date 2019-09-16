@@ -25,5 +25,5 @@ Die Definition der Felder:
 | NumberOfRooms          | Number(2,1)   | Anzahl Zimmer                             |
 | NumberOfBathrooms      | Number(2)   | Anzahl Nasszellen                         |
 | NumberOfParkings       | Number(2)   | Anzahl Parkplätze                         |
-| ConstructionQuality    | Nomenklatur | Ausbaustandard                            | Bankenspezifische Kategorien |
-| PropertyCondition      | Nomenklatur | Gebäudezustand                            | Bankenspezifische Kategorien |
+| ConstructionQuality    | Nomenklatur | Ausbaustandard    | Bankenspezifische Kategorien (vgl. [Konfigfile](Konfigurationsfile)) |
+| PropertyCondition      | Nomenklatur | Gebäudezustand    | Bankenspezifische Kategorien (vgl. [Konfigfile](Konfigurationsfile)) |

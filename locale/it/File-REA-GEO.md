@@ -12,6 +12,7 @@ La definizione dei campi nella tabella Buildings:
 | StreetNumber           | String(10)  | Numero civico|
 | ZipCode                | Number(4)   | NPA           |
 | Community              | String(200) | Località           |
+| DesignationOfBuilding  | String(200) | Designazione dell’edificio |
 | Canton             	 | Nomenclatura | Cantone                         | 1=Zurigo;<br/> 2=Berna;<br/> 3=Lucerna;<br/> 4=Uri;<br/> 5=Svitto;<br/> 6=Obvaldo;<br/> 7=Nidvaldo;<br/> 8=Glarona;<br/> 9=Zugo;<br/> 10=Friborgo;<br/> 11=Soletta;<br/> 12=Basilea città;<br/> 13=Basilea campagna;<br/> 14=Sciaffusa;<br/> 15=Appenzello esterno;<br/> 16=Appenzello interno;<br/> 17=S. Gallo;<br/> 18=Grigioni;<br/> 19=Argovia;<br/> 20=Tutgovia;<br/> 21=Ticino;<br/> 22=Vaud;<br/> 23=Vallese;<br/> 24=Neuchâtel;<br/> 25=Ginevra;<br/> 26=Giura |
 | MajorStatisticalRegion | Nomenclatura | Grande regione               | 1=Regione del Lemano;<br/> 2=Espace Mittelland;<br/> 3=Svizzera nordoccidentale;<br/> 4=Zurigo;<br/> 5=Svizzera orientale;<br/> 6=Svizzera centrale;<br/> 7=Ticino |
 | CommunityType          | Nomenclatura | Tipo di comune    | 1=Comune urbano di un grande agglomerato;<br/> 2=Comune urbano di un agglomerato medio;<br/> 3=Comune urbano di un piccolo/fuori agglomerato;<br/> 4=Comune periurbano di elevata densità;<br/> 5=Comune periurbano di media densità;<br/> 6=Comune periurbano di bassa densità;<br/> 7=Comune di un centro rurale;<br/> 8=Comune rurale in situazione centrale;<br/> 9=Comune rurale periferico |

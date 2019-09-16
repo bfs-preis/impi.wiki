@@ -7,18 +7,17 @@ Ci-après un exemple de fichier de configuration :
 ```
    {"Mappings": {
         "CondominiumType": {
-            "Geschosswohnung": "1",
-            "Attikawohnung": "2",
-            "Gartenwohnung": "3",
-            "Loft": "4",
-            "Andere": "5"
+            "Appartement": "1",
+            "Appartement en attique": "2",
+            "Appartement avec jardin": "3",
+            "Loft": "4"
         },
         "SingleFamilyHouseType":{
-            "Freistehend": "1",
-            "Doppelhaushälfte": "2",
-            "Reiheneckhaus": "3",
-            "Reiheneckhaus": "4",
-            "Terrassenhaus": "5"
+            "Maison individuelle": "1",
+            "Maison jumelée": "2",
+            "Maison mitoyenne d'angle": "3",
+            "Maison mitoyenne qui ne bénéficie pas d'une situation d'angle": "4",
+            "Maison en terrasse": "5"
         }},
     "Scales":{
         "PropertyCondition": "1.0-5.0",

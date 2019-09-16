@@ -23,7 +23,7 @@ Die Datei `impi-win-build.zip` herunterladen und entpacken.
 
 Danach die Datei `IMPI.exe` starten. (Eventuell muss die Datei noch Unblocked werden -->Properties-->Unblock)
 
-#### Setup
+### Setup
 Die Datei `IMPI.Setup.{version}.exe` herunterladen. (Eventuell muss die Datei noch Unblocked werden -->Properties-->Unblock)
 
 Danach das Setup starten. (Wird unter `{SystemDrive}:\Users\{Benutzer}\AppData\Local\Programs\impi` installiert)

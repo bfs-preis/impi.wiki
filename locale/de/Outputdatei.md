@@ -8,8 +8,8 @@ Die Definition der Felder:
 | TransactionDate        | String (DD.MM.YYYY)        | Transaktionsdatum                         |
 | Price                  | Number(,2)  | Finaler Kaufpreis                         |
 | ObjectType             | Nomenklatur | Objektart                                 | 1=Einfamilienhaus<br/> 2=Eigentumswohnung                                                                        |
-| SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | Berichterstatter-spezifisch            |
-| CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | Berichterstatter-spezifisch                                        |
+| SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | Bankenspezifische Kategorien |
+| CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | Bankenspezifische Kategorien |
 | PrimaryOrSecondary<br/>Home | Nomenklatur | Erst- bzw. Zweitwohnung          | 1=Erstwohnung<br/> 2=Zweitwohnung                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenklatur | selbstgenutzt bzw. vermietet     | 1=selbstgenutzt<br/> 2=vermietet                                                                                 |
 | YearOfConstruction     | Nomenklatur | Baujahr               | 1=vor 1919<br/> 2=1919 bis 1945<br/> 3=1946 bis 1970<br/> 4=1971 bis 1990<br/> 5=1991 bis 2005<br/> 6=2006 bis 2015<br/> 7=nach 2015 |
@@ -20,8 +20,8 @@ Die Definition der Felder:
 | NumberOfRooms          | Number(2,1)   | Anzahl Zimmer                             |
 | NumberOfBathrooms      | Number(2)   | Anzahl Nasszellen                         |
 | NumberOfParkings       | Number(2)   | Anzahl Parkplätze                         |
-| ConstructionQuality    | Nomenklatur | Ausbaustandard                            | Berichterstatter-spezifisch                                                            |
-| PropertyCondition      | Nomenklatur | Gebäudezustand                            | Berichterstatter-spezifisch                                                                 |
+| ConstructionQuality    | Nomenklatur | Ausbaustandard                            | Bankenspezifische Kategorien |
+| PropertyCondition      | Nomenklatur | Gebäudezustand                            | Bankenspezifische Kategorien |
 | Canton             	 | Nomenklatur | Kanton                         | 1=Zürich<br/> 2=Bern<br/> 3=Luzern<br/> 4=Uri<br/> 5=Schwyz<br/> 6=Obwalden<br/> 7=Nidwalden<br/> 8=Glarus<br/> 9=Zug<br/> 10=Fribourg<br/> 11=Solothurn<br/> 12=Basel-Stadt<br/> 13=Basel-Landschaft<br/> 14=Schaffhausen<br/> 15=Appenzell Ausserrhoden<br/> 16=Appenzell Innerrhoden<br/> 17=St. Gallen<br/> 18=Graubünden<br/> 19=Aargau<br/> 20=Thurgau<br/> 21=Ticino<br/> 22=Vaud<br/> 23=Valais<br/> 24=Neuchâtel<br/> 25=Genève<br/> 26=Jura |
 | MajorStatisticalRegion | Nomenklatur | Grossregionen               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Nordwestschweiz<br/> 4=Zürich<br/> 5=Ostschweiz<br/> 6=Zentralschweiz<br/> 7=Ticino |
 | CommunityType          | Nomenklatur | Gemeindetyp    | 1=Städtische Gemeinde einer grossen Agglomeration<br/> 2=Städtische Gemeinde einer mittelgrossen Agglomeration<br/> 3=Städtische Gemeinde einer kleinen oder ausserhalb einer Agglomeration<br/> 4=Periurbane Gemeinde hoher Dichte<br/> 5=Periurbane Gemeinde mittlerer Dichte<br/> 6=Periurbane Gemeinde geringer Dichte<br/> 7=Ländliche Zentrumsgemeinde<br/> 8=Ländliche Gemeinde nahe grosser Agglomerationen<br/> 9=Ländliche periphere Gemeinde |
@@ -37,9 +37,9 @@ Die Definition der Felder:
 | DistanceToLakes| Nomenklatur | Distanz zum nächsten See in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToRivers| Nomenklatur | Distanz zum nächsten Fluss in Meter | 1=0 bis 100m<br/> 2=über 100m |
 | DistanceToHighVoltage<br/>PowerLines| Nomenklatur | Distanz zur nächsten Hochspannungsleitung in Meter | 1=0 bis 100m<br/> 2=über 100m |
-|ValidationFlags| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
+|ValidationFlags*| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
 | MatchingType | Nomenklatur |   | 0=objektgenaues Matching<br/> 1=Matching Strassenmitte<br/> 2=Matching PLZ<br/> 3 und 4=kein Matching möglich|
 
-
+Im Feld «ValidationFlags» wird vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden. Der Validierungscode entspricht der Summe aller x-ten Potenzen von 2. Wobei x für die jeweilige Nummer (vgl. https://github.com/bfs-preis/impi/wiki/Validierung) der verletzten Regel steht. Die Formel für den Validierungscode bei einer Verletzung der Regeln 1, 5 und 33 sieht beispielsweise folgendermassen aus: 21 + 25 + 233 = 8589934626.
  
 

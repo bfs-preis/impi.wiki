@@ -24,12 +24,12 @@ Im IMPI-Tool werden die Eingangsdaten der Berichterstatter validiert. Nach dem A
 21. ObjectType = Einfamilienhaus and LandArea ≤ zero, RedFlag: true
 22. ObjectType = Einfamilienhaus and Format of LandArea ≠ Number(6), RedFlag: true
 23. ObjectType = Einfamilienhaus and SingleFamilyHouseType is missing, RedFlag: false
-24. ObjectType = Einfamilienhaus and SingleFamilyHouseType ≠ Freistehend, Doppelhaushälfte, Reiheneckhaus, Reihenmittelhaus, Terrassenhaus, Andere, RedFlag: false
+24. ObjectType = Einfamilienhaus and SingleFamilyHouseType ≠ Freistehend, Doppelhaushälfte, Reiheneckhaus, Reihenmittelhaus, Terrassenhaus, Andere, RedFlag: false -> Wurde deaktiviert 
 25. ObjectType = Eigentumswohnung and NetLivingArea is missing, RedFlag: true
 26. ObjectType = Eigentumswohnung and NetLivingArea ≤ zero, RedFlag: true
 27. ObjectType = Eigentumswohnung and Format of NetLivingArea ≠ Number(4), RedFlag: true
 28. ObjectType = Eigentumswohnung and CondominiumType is missing, RedFlag: false
-29. ObjectType = Eigentumswohnung and CondominiumType ≠ Geschosswohnung, Attikawohnung, Gartenwohnung, Loft or Andere, RedFlag: false
+29. ObjectType = Eigentumswohnung and CondominiumType ≠ Geschosswohnung, Attikawohnung, Gartenwohnung, Loft or Andere, RedFlag: false -> Wurde deaktiviert 
 30. YearOfConstruction is missing, RedFlag: true
 31. YearOfConstruction Format ≠ Number(4), RedFlag: true
 32. NumberOfRooms is missing, RedFlag: false
@@ -42,9 +42,9 @@ Im IMPI-Tool werden die Eingangsdaten der Berichterstatter validiert. Nach dem A
 39. NumberOfParkings < zero, RedFlag: false
 40. NumberOfParkings Format ≠ Number(2), RedFlag: false
 41. ConstructionQuality is missing, RedFlag: false
-42. ConstructionQuality ≠ schlecht, durchschnittlich, gut or sehr gut, RedFlag: false
+42. ConstructionQuality ≠ schlecht, durchschnittlich, gut or sehr gut, RedFlag: false -> Wurde deaktiviert 
 43. PropertyCondition is missing, RedFlag: false
-44. PropertyCondition ≠ schlecht, intakt, saniert or neuwertig, RedFlag: false
+44. PropertyCondition ≠ schlecht, intakt, saniert or neuwertig, RedFlag: false -> Wurde deaktiviert 
 45. PrimaryOrSecondaryHome is missing, RedFlag: false
 46. PrimaryOrSecondaryHome ≠ Erstwohnung or Zweitwohnung, RedFlag: false
 47. OwnerOccupiedOrRented is missing, RedFlag: false

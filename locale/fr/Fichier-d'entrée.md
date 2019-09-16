@@ -11,8 +11,8 @@ Définition des champs :
 | ZipCode                | Number(4)   | NPA               |
 | Community              | String(200) | Lieu                |
 | ObjectType             | Nomenclature | Type d'objet   | 1=maison unifamiliale<br/> 2=appartement                                                                        |
-| SingleFamilyHouseType  | Nomenclature | Type de maison | Catégories spécifiques à l’institut de crédit|
-| CondominiumType        | Nomenclature | Type d'appartement | Catégories spécifiques à l’institut de crédit|
+| SingleFamilyHouseType  | Nomenclature | Type de maison | Catégories spécifiques à l’institut de crédit (voir. [Fichier de configuration](Fichier de configuration))|
+| CondominiumType        | Nomenclature | Type d'appartement | Catégories spécifiques à l’institut de crédit (voir. [Fichier de configuration](Fichier de configuration))|
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |
 | YearOfConstruction     | Number(4)| Année de construction               | |
@@ -23,6 +23,6 @@ Définition des champs :
 | NumberOfRooms          | Number(2,1)   | Nombre de pièces                         |
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
 | NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |
-| ConstructionQuality    | Nomenclature | Qualité de la construction | Catégories spécifiques à l’institut de crédit |
-| PropertyCondition      | Nomenclature | Etat du bâtiment | Catégories spécifiques à l’institut de crédit|
+| ConstructionQuality    | Nomenclature | Qualité de la construction | Catégories spécifiques à l’institut de crédit (voir. [Fichier de configuration](Fichier de configuration)) |
+| PropertyCondition      | Nomenclature | Etat du bâtiment | Catégories spécifiques à l’institut de crédit (voir. [Fichier de configuration](Fichier de configuration))|
 

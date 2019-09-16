@@ -36,9 +36,12 @@ Définition des champs :
 | DistanceToLakes| Nomenclature | Distance jusqu'au lac le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
 | DistanceToRivers| Nomenclature | Distance jusqu'au cours d'eau le plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
 | DistanceToHighVoltage<br/>PowerLines| Nomenclature | Distance jusqu'à la ligne à haute tension la plus proche (en mètres) | 1=0 jusqu'à 100m<br/> 2=plus que 100m |
-|ValidationFlags| Texte     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
+|ValidationFlags*| Texte     | Le code indique quelles règles de validation ont été violées pour la transaction.| |
 | MatchingType | Nomenclature |   | 0=Matching précis<br/> 1=Matching au milieu de la rue<br/> 2=Matching au centre du NPA<br/> 3 und 4=Matching pas possible|
 
+*Le champ "ValidationFlag" indique quelles règles de validation ont été violées pour une transaction particulière. Le code de validation correspond à la somme de toutes les x-ièmes puissances de 2, où x représente le numéro correspondant (voir [Validation](Validation)) de la règle violée. La formule du code de validation pour une violation des règles 1, 5 et 33, par exemple, est la suivante : 2<sup>1</sup> + 2<sup>5</sup> + 2<sup>33</sup> = 8589934626.
+
+Le logiciel IMPI produit en plus du fichier de sortie, également un fichier journal (log). Celui-ci contient les informations concernant la qualité de correspondance des adresses (MatchingType), de la validation des données d’entrée et les nomenclatures spécifiques des banques du fichier de configuration. 
 
  
 

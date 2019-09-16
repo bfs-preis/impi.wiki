@@ -7,8 +7,8 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | TransactionDate        | String (DD.MM.YYYY)        | Data della transazione                      |
 | Price                  | Number(,2)  | Prezzo di acquisto                         |
 | ObjectType             | Nomenclatura | Tipo di immobile                                 | 1=casa unifamiliare; <br/> 2=appartamento                                                                        |
-| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare                              | Categorie specifiche all’istituto di credito |
-| CondominiumType        | Nomenclatura | Tipo di appartamento                     | Categorie specifiche all’istituto di credito|
+| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare                              | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione))  |
+| CondominiumType        | Nomenclatura | Tipo di appartamento                     | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione)) |
 | PrimaryOrSecondary<br/>Home | Nomenclatura | Utilizzo: abitazione primaria o secondaria          | 1=abitazione primaria; <br/> 2=abitazione secondaria                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclatura | Utilizzo: uso proprio o affitto     | 1=uso proprio; <br/> 2=affitto                                                                                  |
 | YearOfConstruction     | Number(4)| Anno di costruzione                | |
@@ -19,8 +19,8 @@ I dati di transazione del file di input e le informazioni sulla posizione del fi
 | NumberOfRooms          | Number(2,1)   | Numero locali                         |
 | NumberOfBathrooms      | Number(2)   | Numero bagni                  |
 | NumberOfParkings       | Number(2)   | Numero posteggi          |
-| ConstructionQuality    | Nomenclatura | Standard costruttivo                | Categorie specifiche all’istituto di credito |
-| PropertyCondition      | Nomenclatura | Stato dell'immobile                            | Categorie specifiche all’istituto di credito |
+| ConstructionQuality    | Nomenclatura | Standard costruttivo                | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione))  |
+| PropertyCondition      | Nomenclatura | Stato dell'immobile                            | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione))  |
 | Canton             	 | Nomenclatura | Cantone                         | 1=Zurigo;<br/> 2=Berna;<br/> 3=Lucerna;<br/> 4=Uri;<br/> 5=Svitto;<br/> 6=Obvaldo;<br/> 7=Nidvaldo;<br/> 8=Glarona;<br/> 9=Zugo;<br/> 10=Friborgo;<br/> 11=Soletta;<br/> 12=Basilea città;<br/> 13=Basilea campagna;<br/> 14=Sciaffusa;<br/> 15=Appenzello esterno;<br/> 16=Appenzello interno;<br/> 17=S. Gallo;<br/> 18=Grigioni;<br/> 19=Argovia;<br/> 20=Tutgovia;<br/> 21=Ticino;<br/> 22=Vaud;<br/> 23=Vallese;<br/> 24=Neuchâtel;<br/> 25=Ginevra;<br/> 26=Giura |
 | MajorStatisticalRegion | Nomenclatura | Grande regione               | 1=Regione del Lemano;<br/> 2=Espace Mittelland;<br/> 3=Svizzera nordoccidentale;<br/> 4=Zurigo;<br/> 5=Svizzera orientale;<br/> 6=Svizzera centrale;<br/> 7=Ticino |
 | CommunityType          | Nomenclatura | Tipo di comune    | 1=Comune urbano di un grande agglomerato;<br/> 2=Comune urbano di un agglomerato medio;<br/> 3=Comune urbano di un piccolo/fuori agglomerato;<br/> 4=Comune periurbano di elevata densità;<br/> 5=Comune periurbano di media densità;<br/> 6=Comune periurbano di bassa densità;<br/> 7=Comune di un centro rurale;<br/> 8=Comune rurale in situazione centrale;<br/> 9=Comune rurale periferico |

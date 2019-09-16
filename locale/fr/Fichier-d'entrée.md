@@ -24,5 +24,5 @@ Définition des champs :
 | NumberOfBathrooms      | Number(2)   | Nombre de salles de bains                  |
 | NumberOfParkings       | Number(2)   | Nombre de places de stationnement          |
 | ConstructionQuality    | Nomenclature | Qualité de la construction | Catégories spécifiques à l’institut de crédit (voir. [Fichier de configuration](Fichier de configuration)) |
-| PropertyCondition      | Nomenclature | Etat du bâtiment | Catégories spécifiques à l’institut de crédit (voir. [Fichier de configuration](Fichier de configuration))|
+| PropertyCondition      | Nomenclature | Etat du bâtiment | Catégories spécifiques à l’institut de crédit (voir. [Fichier de configuration](Fichier-de-configuration))|
 

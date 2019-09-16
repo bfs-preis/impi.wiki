@@ -13,10 +13,10 @@ La version plus récente peut être téléchargée à l’adresse https://github
 
 | Fichiers                       | Type           |
 | ------------------------------ | -------------- |
-| impi-{version}-x86.AppImage | Linux AppImage 32bit|
-| impi-{version}-x86_64.AppImage | Linux AppImage 64bit|
 | impi-win-build.zip             | Windows Build  |
-| IMPI.Setup.{version}.exe       | Windows Setup  |
+| IMPI.Setup.{version}.exe | Windows Setup|
+| impi-{version}-x86_64.AppImage | Linux AppImage 64bit|
+| impi-cli-{version}-.tar.gz     | Linux Commandline |
 
 
 ## Version Windows
@@ -45,16 +45,16 @@ Le fichier doit être exécutable (`chmod a+x impi-{version}-x86_64.AppImage`).
 
 Ensuite le fichier peut être exécuté.
 
-# Ligne de commande
+### Ligne de commande
 
-## help
+#### help
 Montre l’aide de la ligne de commande.
 
 ```
 IMPI.exe --help
 ```
 
-## cli
+#### cli
 Démarre IMPI en mode ligne de commande. Pour ce faire, il faut transmettre les arguments nécessaires.
 
 ```
@@ -73,7 +73,7 @@ Options:
   --kfactor, --kf        executes k factor test   [boolean] [default: "false"]      
 ```
 
-## result
+#### result
 Affiche l’aperçu graphique du résultat d’un fichier de sortie.
 Si aucun fichier de sortie n’est indiqué, il faut d’abord en choisir un (FileOpenDialog).
 

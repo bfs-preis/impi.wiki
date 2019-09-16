@@ -10,8 +10,8 @@ Définition des champs :
 | StreetNumber           | String(10)  | Numéro de rue     |
 | ZipCode                | Number(4)   | NPA               |
 | Community              | String(200) | Lieu                |
-| ObjectType             | Nomenclature | Type d'objet                                 | 1=maison unifamiliale<br/> 2=appartement                                                                        |
-| SingleFamilyHouseType  | Nomenclature | Type de maison                              | 1=maison individuelle<br/> 2=maison jumelée<br/> 3=maison mitoyenne d'angle<br/> 4=maison mitoyenne qui ne bénéficie pas d'une situation d'angle<br/> 5=maison en terrasse<br/> 6=autre            |
+| ObjectType             | Nomenclature | Type d'objet   | 1=maison unifamiliale<br/> 2=appartement                                                                        |
+| SingleFamilyHouseType  | Nomenclature | Type de maison | Catégories spécifiques à l’institut de crédit|
 | CondominiumType        | Nomenclature | Type d'appartement                     | 1=appartement à l'étage<br/> 2=appartement en attique<br/> 3=appartement avec jardin<br/> 4=loft<br/> 5=autre                                        |
 | PrimaryOrSecondary<br/>Home | Nomenclature | Usage : résidence principale ou secondaire          | 1=résidence principale<br/> 2=résidence secondaire                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclature | Usage : logement à usage propre ou offert en location     | 1=logement à usage propre<br/> 2=logement offert en location                                                                                 |

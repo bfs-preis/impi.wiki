@@ -11,8 +11,8 @@ La definizione dei campi:
 | ZipCode                | Number(4)   | Indirizzo (NPA)               |
 | Community              | String(200) | Indirizzo (località)                |
 | ObjectType             | Nomenclatura | Tipo di immobile                                 | 1=casa unifamiliare; <br/> 2=appartamento                                                                        |
-| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare                              | 1=indipendente/isolata; <br/> 2=gemella; <br/> 3=a schiera: d'angolo;<br/> 4=a schiera: centrale;<br/> 5=terrazzata; <br/> 6=altro            |
-| CondominiumType        | Nomenclatura | Tipo di appartamento                     | 1=appartamento ai piani; <br/> 2=attico; <br/> 3=pianterreno (con giardino);<br/> 4=loft; <br/> 5=altro                                        |
+| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare | Categorie specifiche all’istituto di credito |
+| CondominiumType        | Nomenclatura | Tipo di appartamento   | Categorie specifiche all’istituto di credito |
 | PrimaryOrSecondary<br/>Home | Nomenclatura | Utilizzo: abitazione primaria o secondaria          | 1=abitazione primaria; <br/> 2=abitazione secondaria                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclatura | Utilizzo: uso proprio o affitto     | 1=uso proprio; <br/> 2=affitto                                                                                  |
 | YearOfConstruction     | Number(4)| Anno di costruzione                | |
@@ -23,7 +23,7 @@ La definizione dei campi:
 | NumberOfRooms          | Number(2,1)   | Numero locali                         |
 | NumberOfBathrooms      | Number(2)   | Numero bagni                  |
 | NumberOfParkings       | Number(2)   | Numero posteggi          |
-| ConstructionQuality    | Nomenclatura | Standard costruttivo                | 1=pessimo; <br/> 2=medio; <br/> 3=buono; <br/> 4=ottimo                                                            |
-| PropertyCondition      | Nomenclatura | Stato dell'immobile                            | 1=pessimo; <br/> 2=integro; <br/> 3=risanato; <br/> 4=come nuovo, nuovo                                                                 |
+| ConstructionQuality    | Nomenclatura | Standard costruttivo    | Categorie specifiche all’istituto di credito |
+| PropertyCondition      | Nomenclatura | Stato dell'immobile     | Categorie specifiche all’istituto di credito |
 
 

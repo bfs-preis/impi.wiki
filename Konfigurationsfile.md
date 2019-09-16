@@ -2,8 +2,7 @@ Bei den vier Variablen "Singlefamilyhousetype", "CondominiumType", «Constructio
 
 
 ```
-{
-    "Mappings": {
+{    "Mappings": {
         "CondominiumType": {
             "Geschosswohnung": "1",
             "Attikawohnung": "2",
@@ -17,11 +16,9 @@ Bei den vier Variablen "Singlefamilyhousetype", "CondominiumType", «Constructio
             "Reiheneckhaus": "3",
             "Reiheneckhaus": "4",
             "Terrassenhaus": "5"
-        }
-    },
+        }},
     "Scales":{
         "PropertyCondition": "1.0-5.0",
         "ConstructionQuality": "1.0-5.0"
-    }
-}
+    }}
 ```

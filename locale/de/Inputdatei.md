@@ -13,8 +13,8 @@ Die Definition der Felder:
 | ZipCode                | Number(4)   | PLZ                |
 | Community              | String(200) | Ort                |
 | ObjectType             | Nomenklatur | Objektart                                 | 1=Einfamilienhaus<br/> 2=Eigentumswohnung                                                                        |
-| SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ                       | Bankenspezifische Kategorien vgl. [Konfigfile](Konfigurationsfile)|
-| CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ                     | Bankenspezifische Kategorien|
+| SingleFamilyHouseType  | Nomenklatur | Einfamilienhaus-Typ    | Bankenspezifische Kategorien (vgl. [Konfigfile](Konfigurationsfile))|
+| CondominiumType        | Nomenklatur | Eigentumswohnungs-Typ  | Bankenspezifische Kategorien (vgl. [Konfigfile](Konfigurationsfile))|
 | PrimaryOrSecondary<br/>Home | Nomenklatur | Nutzung: Erst- bzw. Zweitwohnung          | 1=Erstwohnung<br/> 2=Zweitwohnung                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenklatur | Nutzung: selbstgenutzt bzw. vermietet     | 1=selbstgenutzt<br/> 2=vermietet                                                                                 |
 | YearOfConstruction     | Number(4)| Baujahr               | |

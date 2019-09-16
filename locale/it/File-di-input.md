@@ -11,8 +11,8 @@ La definizione dei campi:
 | ZipCode                | Number(4)   | Indirizzo (NPA)               |
 | Community              | String(200) | Indirizzo (località)                |
 | ObjectType             | Nomenclatura | Tipo di immobile                                 | 1=casa unifamiliare; <br/> 2=appartamento                                                                        |
-| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare | Categorie specifiche all’istituto di credito |
-| CondominiumType        | Nomenclatura | Tipo di appartamento   | Categorie specifiche all’istituto di credito |
+| SingleFamilyHouseType  | Nomenclatura | Tipo di casa unifamiliare | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione)) |
+| CondominiumType        | Nomenclatura | Tipo di appartamento   | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione)) |
 | PrimaryOrSecondary<br/>Home | Nomenclatura | Utilizzo: abitazione primaria o secondaria          | 1=abitazione primaria; <br/> 2=abitazione secondaria                                                                                |
 | OwnerOccupiedOr<br/>Rented  | Nomenclatura | Utilizzo: uso proprio o affitto     | 1=uso proprio; <br/> 2=affitto                                                                                  |
 | YearOfConstruction     | Number(4)| Anno di costruzione                | |
@@ -23,7 +23,7 @@ La definizione dei campi:
 | NumberOfRooms          | Number(2,1)   | Numero locali                         |
 | NumberOfBathrooms      | Number(2)   | Numero bagni                  |
 | NumberOfParkings       | Number(2)   | Numero posteggi          |
-| ConstructionQuality    | Nomenclatura | Standard costruttivo    | Categorie specifiche all’istituto di credito |
-| PropertyCondition      | Nomenclatura | Stato dell'immobile     | Categorie specifiche all’istituto di credito |
+| ConstructionQuality    | Nomenclatura | Standard costruttivo    | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione)) |
+| PropertyCondition      | Nomenclatura | Stato dell'immobile     | Categorie specifiche all’istituto di credito ([File di configurazione](File-di-configurazione)) |
 
 

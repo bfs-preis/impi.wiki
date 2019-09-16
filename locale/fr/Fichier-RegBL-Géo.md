@@ -13,6 +13,7 @@ Définition des champs de la table « Buildings » :
 | StreetNumber           | String(10)  | Numéro de maison|
 | ZipCode                | Number(4)   | NAP           |
 | Community              | String(200) | Lieu           |
+| DesignationOfBuilding  | String(200) | Désignation du bâtiment |
 | Canton             	 |  Nomenclature | Canton                         | 1=Zurich;<br/> 2=Berne;<br/> 3=Lucerne;<br/> 4=Uri;<br/> 5=Schwyz;<br/> 6=Obwald;<br/> 7=Nidwald;<br/> 8=Glaris;<br/> 9=Zoug;<br/> 10=Fribourg;<br/> 11=Soleure;<br/> 12=Bâle-Ville;<br/> 13=Bâle-Campagne;<br/> 14=Schaffhouse;<br/> 15=Appenzell Rh.-Ext.;<br/> 16=Appenzell Rh.-Int.;<br/> 17=Saint-Gall;<br/> 18=Grisons;<br/> 19=Argovie;<br/> 20=Thurgovie;<br/> 21=Tessin;<br/> 22=Vaud;<br/> 23=Valais;<br/> 24=Neuchâtel;<br/> 25=Genève;<br/> 26=Jura |
 | MajorStatisticalRegion | Nomenclature | Grande région               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Suisse du Nord-Oues<br/> 4=Zürich<br/> 5=Suisse orientale<br/> 6=Suisse centrale<br/> 7=Ticino |
 | CommunityType          | Nomenclature | Type de commune    | 1=Commune urbaine d'une grande agglomération<br/> 2=Commune urbaine d'une agglomération moyenne<br/> 3=Commune urbaine d'une petite ou hors agglomération<br/> 4=Commune périurbaine de forte densité<br/> 5=Commune périurbaine de moyenne densité<br/> 6=Commune périurbaine de faible densité<br/> 7=Commune d'un centre rural<br/> 8=Commune rurale en situation centrale<br/> 9=Commune rurale périphérique |

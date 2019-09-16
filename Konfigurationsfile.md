@@ -2,7 +2,7 @@ Bei den vier Variablen "Singlefamilyhousetype", "CondominiumType", «Constructio
 
 
 ```
-{    "Mappings": {
+   {"Mappings": {
         "CondominiumType": {
             "Geschosswohnung": "1",
             "Attikawohnung": "2",

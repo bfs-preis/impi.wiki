@@ -40,6 +40,6 @@ Die Definition der Felder:
 |ValidationFlags*| Text     | Binärcode vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden.| |
 | MatchingType | Nomenklatur |   | 0=objektgenaues Matching<br/> 1=Matching Strassenmitte<br/> 2=Matching PLZ<br/> 3 und 4=kein Matching möglich|
 
-**Im Feld «ValidationFlags» wird vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden. Der Validierungscode entspricht der Summe aller x-ten Potenzen von 2. Wobei x für die jeweilige Nummer (vgl. ([Validierung](Validierung))) der verletzten Regel steht. Die Formel für den Validierungscode bei einer Verletzung der Regeln 1, 5 und 33 sieht beispielsweise folgendermassen aus: 2<sup>1</sup> + 2<sup>5</sup> + 2<sup>33</sup> = 8589934626.
+*Im Feld «ValidationFlags» wird vermerkt, welche Validierungsregeln für eine bestimmte Transaktion verletzt wurden. Der Validierungscode entspricht der Summe aller x-ten Potenzen von 2. Wobei x für die jeweilige Nummer (vgl. ([Validierung](Validierung))) der verletzten Regel steht. Die Formel für den Validierungscode bei einer Verletzung der Regeln 1, 5 und 33 sieht beispielsweise folgendermassen aus: 2<sup>1</sup> + 2<sup>5</sup> + 2<sup>33</sup> = 8589934626.
  
 Neben dem Outputfile produziert das IMPI-Tool auch ein Logfile. Darin sind Informationen über die Qualität des Matchings (MatchingType) und die Validierung der Inputdaten enthalten. Zudem werden die bankenspezifischen Nomenklaturen aus dem Konfigfile in die Logfiles geschrieben.

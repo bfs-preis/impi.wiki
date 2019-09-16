@@ -7,8 +7,7 @@ Bei den vier Variablen "Singlefamilyhousetype", "CondominiumType", «Constructio
             "Geschosswohnung": "1",
             "Attikawohnung": "2",
             "Gartenwohnung": "3",
-            "Loft": "4",
-            "Andere": "5"
+            "Loft": "4"
         },
         "SingleFamilyHouseType":{
             "Freistehend": "1",

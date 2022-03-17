@@ -17,8 +17,8 @@ La definizione dei campi nella tabella Buildings:
 | MajorStatisticalRegion | Nomenclatura | Grande regione               | 1=Regione del Lemano;<br/> 2=Espace Mittelland;<br/> 3=Svizzera nordoccidentale;<br/> 4=Zurigo;<br/> 5=Svizzera orientale;<br/> 6=Svizzera centrale;<br/> 7=Ticino |
 | CommunityType          | Nomenclatura | Tipo di comune    | 1=Comune urbano di un grande agglomerato;<br/> 2=Comune urbano di un agglomerato medio;<br/> 3=Comune urbano di un piccolo/fuori agglomerato;<br/> 4=Comune periurbano di elevata densità;<br/> 5=Comune periurbano di media densità;<br/> 6=Comune periurbano di bassa densità;<br/> 7=Comune di un centro rurale;<br/> 8=Comune rurale in situazione centrale;<br/> 9=Comune rurale periferico |
 | SecondAppartement Quota | Boolean     | Quota di abitazioni secondarie del comune | Sì= più del 20%; no= fino al 20% |
-| TaxBurden              | Nomenclatura | Carico fiscale nel comune in % | 1=0 fino a 5.4%<br/>  2=oltre 5.4 fino a 6.8%<br/> 3=oltre 6.8% |
-| TravelTimeToCenters    | Nomenclatura | Distanza dai centri in minuti | 1=0 fino a 11min<br/> 2=oltre 11 fino a 18min<br/> 3=oltre 18min |
+| TaxBurden              | Nomenclatura | Carico fiscale nel comune in % (per un'economia domestica tipo) | 1=basso (0 fino a 5,1%)<br/>  2=medio (oltre 5,1 fino a 7,1%)<br/> 3=elevato (oltre 7,1%) |
+| TravelTimeToCenters    | Nomenclatura | Distanza dai centri (media standardizzata) | 1=breve<br/> 2=media<br/> 3=lunga |
 | PublicTransportQuality | Nomenclatura | Qualità dei trasporti pubblici | 1=Classe A<br/> 2=Classe B<br/> 3=Classe C<br/> 4=Classe D<br/> 5=Classe E |
 | NoiseExposure | Nomenclatura | Inquinamento fonico aggregato (in Decibel)  | 1=0 fino a 45db<br/>  2=oltre 45 fino a 52db<br/> 3=oltre 52db |
 | Slope          | Nomenclatura | Pendenza del terreno | 1=0 fino a 4 gradi<br/> 2=oltre 4 fino a 9 gradi<br/> 3=oltre 9 gradi|

@@ -18,8 +18,8 @@ Définition des champs de la table « Buildings » :
 | MajorStatisticalRegion | Nomenclature | Grande région               | 1=Région lémanique<br/> 2=Espace Mittelland<br/> 3=Suisse du Nord-Oues<br/> 4=Zürich<br/> 5=Suisse orientale<br/> 6=Suisse centrale<br/> 7=Ticino |
 | CommunityType          | Nomenclature | Type de commune    | 1=Commune urbaine d'une grande agglomération<br/> 2=Commune urbaine d'une agglomération moyenne<br/> 3=Commune urbaine d'une petite ou hors agglomération<br/> 4=Commune périurbaine de forte densité<br/> 5=Commune périurbaine de moyenne densité<br/> 6=Commune périurbaine de faible densité<br/> 7=Commune d'un centre rural<br/> 8=Commune rurale en situation centrale<br/> 9=Commune rurale périphérique |
 | SecondAppartement<br/>Quota | Boolean     | Proportion de résidences secondaires (au dessus 20%) |  |
-| TaxBurden              | Nomenclature | Charge fiscale par commune (en %) | 1=0 jusqu'à 5.4%<br/>  2=plus que 5.4 jusqu'à 6.8%<br/> 3=plus de 6.8% |
-| TravelTimeToCenters    | Nomenclature | Temps de trajet aux centres (en minutes) | 1=0 jusqu'à 11min<br/> 2=plus que 11 jusqu'à 18min<br/> 3=plus que 18min |
+| TaxBurden              | Nomenclature | Charge fiscale par commune (en % pour un ménage type) | 1=petite (0 jusqu'à 5.1%)<br/>  2=moyenne (plus que 5.1 jusqu'à 7.1%)<br/> 3=élevée (plus de 7.1)% |
+| TravelTimeToCenters    | Nomenclature | Temps de trajet aux centres (moyenne standardisée) | 1=court<br/> 2=moyen<br/> 3=long |
 | PublicTransportQuality | Nomenclature | Qualité de desserte par les transports publics | 1=Classe A<br/> 2=Classe B<br/> 3=Classe C<br/> 4=Classe D<br/> 5=Classe E |
 | NoiseExposure | Nomenclature | Exposition au bruit (en décibels) | 1=0 jusqu'à 45db<br/>  2=plus que 45 jusqu'à 52db<br/> 3=plus que 52db |
 | Slope          | Nomenclature | Déclivité du terrain | 1=0 jusqu'à 4 degrés<br/> 2=plus que 4 jusqu'à 9 degrés<br/> 3=plus que 9 degrés|

@@ -3,17 +3,17 @@ For the four variables ‘Single family house type’, ‘Condominium type’, �
 ```
    {"Mappings": {
         "CondominiumType": {
-            "Appartamento ai piani": "1",
-            "Attico": "2",
-            "Pianterreno (con giardino)": "3",
+            "Floor flat": "1",
+            "Penthouse": "2",
+            "Ground floor (with garden)": "3",
             "Loft": "4"
         },
         "SingleFamilyHouseType":{
-            "Indipendente": "1",
-            "Gemella": "2",
-            "A schiera: d'angolo": "3",
-            "A schiera: centrale": "4",
-            "Terrazzata": "5"
+            "Detached": "1",
+            "Semi-Detached": "2",
+            "Row house, corner": "3",
+            "Row house, central": "4",
+            "Terraced": "5"
         }},
     "Scales":{
         "PropertyCondition": "1.0-5.0",
